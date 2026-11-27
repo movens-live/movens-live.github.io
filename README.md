@@ -39,4 +39,4 @@ gh repo create movens-live/movens-live.github.io --public --source . --remote or
 |---|---|---|
 | 论文、代码、模型权重、Movens-Duplex 数据集和基准的按钮 | 搜 `RESOURCE LINKS`（第 54–94 行） | 注释里给了“Coming soon”和“Available”两种写法，把对应的 `<span class="res is-soon">` 换成带链接的 `<a class="res is-on" href="...">`，圆点换成 `dot dot-on`，文字换成 `Available` |
 | BibTeX 里的 arXiv 编号 | 搜 `XXXX.XXXXX`（第 228 行） | 换成真实编号 |
-| 结果图 | 搜 `KEY RESULTS FIGURE`（第 185 行） | 把定稿图存成 `static/images/key_results.png`，灰色占位框会自动换成这张图，HTML 不用动 |
+| 结果图 | `static/images/key_results.png`（已放好，就是论文图 4） | 论文里的图 4 改了以后，用 350 dpi 重新导出 PNG 覆盖这个文件；宽高比变了的话，同步改第 188 行 `<img>` 的 width 和 height |
