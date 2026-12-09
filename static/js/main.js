@@ -38,6 +38,68 @@
     video.addEventListener('seeked', markActive);
   }
 
+  /* Hero background video: hold a still frame when the visitor asked for reduced motion. */
+  var heroVideo = document.getElementById('hero-video');
+
+  if (heroVideo) {
+    var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (calm && calm.matches) {
+      heroVideo.removeAttribute('autoplay');
+      heroVideo.pause();
+    } else {
+      var playPromise = heroVideo.play();
+      if (playPromise && typeof playPromise.catch === 'function') { playPromise.catch(function () {}); }
+    }
+  }
+
+  /* Reveal figures and sections as they enter the viewport. */
+  var revealTargets = Array.prototype.slice.call(document.querySelectorAll('.figure, .section, .band'));
+
+  if ('IntersectionObserver' in window && revealTargets.length) {
+    revealTargets.forEach(function (el) { el.classList.add('reveal'); });
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    revealTargets.forEach(function (el) { revealObserver.observe(el); });
+    /* Anything already on screen at load shows immediately. */
+    requestAnimationFrame(function () {
+      revealTargets.forEach(function (el) {
+        if (el.getBoundingClientRect().top < window.innerHeight) {
+          el.classList.add('is-in');
+          revealObserver.unobserve(el);
+        }
+      });
+    });
+  }
+
+  /* Section nav: highlight the section being read. */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.topnav a[href^="#"]'));
+
+  if ('IntersectionObserver' in window && navLinks.length) {
+    var sections = navLinks.map(function (a) {
+      return document.getElementById(a.getAttribute('href').slice(1));
+    });
+
+    var setCurrent = function (id) {
+      navLinks.forEach(function (a) {
+        a.classList.toggle('is-current', a.getAttribute('href') === '#' + id);
+      });
+    };
+
+    var navObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { setCurrent(entry.target.id); }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+
+    sections.forEach(function (s) { if (s) { navObserver.observe(s); } });
+  }
+
   /* Copy BibTeX. */
   var copyBtn = document.getElementById('copy-bibtex');
   var code = document.getElementById('bibtex-code');
