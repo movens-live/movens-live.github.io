@@ -19,216 +19,318 @@
   <meta property="og:image:alt" content="Movens-Live on a Unitree G1 humanoid robot, next to the interaction tasks of Movens-Duplex.">
   <meta name="twitter:card" content="summary_large_image">
 
-  <meta name="theme-color" content="#ffffff">
-  <link rel="icon" type="image/svg+xml" href="static/images/favicon.svg">
+  <meta name="theme-color" content="#090e10">
+  <link rel="icon" href="static/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="static/css/style.css">
+  <script src="static/js/tasks.js" defer></script>
+  <script src="static/js/main.js" defer></script>
 </head>
-<body>
-
-<header class="hero" id="top">
-  <div class="wrap">
-    <h1 class="title">
-      <span class="name">Movens-Live</span>
-      <span class="title-sub">Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion</span>
-    </h1>
-
-    <ul class="authors" aria-label="Authors">
-      <li>Tinghong Ye<sup>1</sup></li>
-      <li>Wendong Bu<sup>1</sup></li>
-      <li>Xinglei Pang<sup>1</sup></li>
-      <li>Zekai Li<sup>1</sup></li>
-      <li>Yujin Long<sup>1</sup></li>
-      <li>Zhiyuan Liu<sup>2</sup></li>
-      <li>Tao Ma<sup>3</sup></li>
-      <li>Juncheng Li<sup>1,&dagger;</sup></li>
-      <li>Jun Xiao<sup>1</sup></li>
-      <li>Yueting Zhuang<sup>1</sup></li>
-      <li>Siliang Tang<sup>1</sup></li>
-    </ul>
-    <ul class="affils" aria-label="Affiliations">
-      <li><sup>1</sup>Zhejiang University</li>
-      <li><sup>2</sup>Peking University</li>
-      <li><sup>3</sup>University of Chinese Academy of Sciences</li>
-    </ul>
-    <p class="author-note"><sup>&dagger;</sup>Corresponding author</p>
-
-    <!-- ================================================================
-         RESOURCE LINKS
-         A link that is out: an <a class="pill" href="REAL-URL">.
-         A link that is not out yet: <span class="pill is-soon">Label<span class="soon">soon</span></span>.
-         The arXiv ID also appears in the BibTeX block further down (XXXX.XXXXX).
-         ================================================================ -->
-    <nav class="links" aria-label="Resources">
-      <span class="pill is-soon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
-        Paper<span class="soon">soon</span>
-      </span>
-      <a class="pill" href="#video">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
-        Video
-      </a>
-      <span class="pill is-soon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
-        Code<span class="soon">soon</span>
-      </span>
-      <span class="pill is-soon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 19h16"/></svg>
-        Weights<span class="soon">soon</span>
-      </span>
-      <span class="pill is-soon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
-        Movens-Duplex<span class="soon">soon</span>
-      </span>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="wave" viewBox="0 0 48 34"><path d="M2 22h6L16 4l8 26 8-26 8 18h6" stroke-width="4.2"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.6a1 1 0 0 1 1.5-.87l13 7.4a1 1 0 0 1 0 1.74l-13 7.4A1 1 0 0 1 6 19.4Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.8"/></symbol>
+  <symbol id="speaker" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q3 4 0 8m3-11q5 7 0 14"/></symbol>
+  <symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+  <symbol id="collapse" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5v-.5A1.5 1.5 0 0 0 14.5 3h-10A1.5 1.5 0 0 0 3 4.5v10A1.5 1.5 0 0 0 4.5 16H5"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</svg>
+<a class="skip" href="#video">Skip to demonstration</a>
+<header id="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><svg aria-hidden="true"><use href="#wave"/></svg>Movens-Live</a>
+    <nav id="sections" aria-label="Sections">
+      <a href="#video">Demo</a><a href="#tasks">Tasks</a><a href="#method">Method</a>
+      <a href="#benchmark">Benchmark</a><a href="#results">Results</a><a href="#bibtex">BibTeX</a>
     </nav>
-  </div>
-
-  <div class="hero-video" id="video">
-    <div class="wrap">
-      <div class="video">
-        <video id="demo-video" controls preload="none" playsinline poster="static/images/demo_poster.jpg">
-          <source src="static/videos/movens-live_demo.mp4" type="video/mp4">
-          Your browser cannot play this video. <a href="static/videos/movens-live_demo.mp4">Download it</a> instead.
-        </video>
-      </div>
-      <ol class="chapters" aria-label="Video chapters">
-        <li><button type="button" class="chapter" data-time="10"><span class="chapter-time">00:10</span>Continuous session</button></li>
-        <li><button type="button" class="chapter" data-time="125"><span class="chapter-time">02:05</span>Turn-taking</button></li>
-        <li><button type="button" class="chapter" data-time="161"><span class="chapter-time">02:41</span>Interruption</button></li>
-        <li><button type="button" class="chapter" data-time="220"><span class="chapter-time">03:40</span>Backchannel</button></li>
-        <li><button type="button" class="chapter" data-time="265"><span class="chapter-time">04:25</span>Pause</button></li>
-        <li><button type="button" class="chapter" data-time="321"><span class="chapter-time">05:21</span>Hesitation</button></li>
-        <li><button type="button" class="chapter" data-time="378"><span class="chapter-time">06:18</span>Third-party speech</button></li>
-      </ol>
-      <p class="hero-video-note">Movens-Live drives a Unitree G1 in real time from live audio and video. Best watched with sound on.</p>
-    </div>
+    <a class="paper-link" href="static/movens-live.pdf" target="_blank" rel="noopener">Paper <svg aria-hidden="true"><use href="#external"/></svg></a>
+    <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="sections" aria-label="Toggle navigation"><svg><use href="#menu"/></svg></button>
   </div>
 </header>
 
-<nav class="topnav" id="topnav" aria-label="Sections">
-  <div class="topnav-inner">
-    <a href="#abstract">Abstract</a>
-    <a href="#video">Video</a>
-    <a href="#method">Method</a>
-    <a href="#benchmark">Benchmark</a>
-    <a href="#results">Results</a>
-    <a href="#sessions">Sessions</a>
-    <a href="#bibtex">BibTeX</a>
-  </div>
-</nav>
-
 <main>
-
-  <figure class="teaser">
-    <a class="zoom" href="static/images/teaser.webp" target="_blank" rel="noopener">
-      <img src="static/images/teaser.webp" width="2000" height="1191" decoding="async" alt="From turn-based control to humanoid full-duplex interaction: turn-based control, stop-and-restart control, and Movens-Live responding to hesitation, third-party speech, pause, backchannel, turn-taking, and interruptions on one timeline.">
-    </a>
-    <figcaption>Turn-based control waits for a button. Stop-and-restart control halts the motion before answering. <b>Movens-Live</b> decides whether, when, and how to respond while the motion continues.</figcaption>
-  </figure>
-  <section class="section" id="abstract">
-    <div class="wrap">
-      <div class="prose">
-        <h2>Abstract</h2>
-        <p>Humanoid robots have shown significant promise for homes and public spaces, where they must keep understanding people while speaking and moving. However, current methods face critical limitations in such interaction, including reliance on pre-segmented instructions, deciding when to respond from speech alone, and a lack of motion continuity across interaction events. To address these challenges, we propose <b>Movens-Live</b>, an end-to-end humanoid full-duplex model that generates concurrent speech and whole-body motion from a continuous audiovisual stream. Specifically, we begin by designing shared understanding and separate memories, so speech and motion each identify external events calling for their response. Building on these memories, we further write behavior states back into the input as vocabulary tokens, so Movens-Live times each response with its ongoing behavior as reference. For mid-motion state switches, we then propose a cross-event transition learning strategy that keeps unexecuted frames, so every change starts from the ongoing motion. Furthermore, we build <b>Movens-Duplex</b>, the first dataset and benchmark for humanoid full-duplex interaction, jointly evaluating interaction decisions, response quality, and cross-event transition stability. Extensive experiments on Movens-Duplex demonstrate that Movens-Live reduces the motion takeover rate on backchannels by <b>85.7%</b>, premature answers at hesitations by <b>35.7%</b>, and jerk at interruptions by <b>63.5%</b>. These results mark a step toward interaction intelligence, whose defining dimension is time.</p>
+  <section class="hero dark" aria-labelledby="title">
+    <div class="hero-film">
+      <video id="hero-video" poster="static/images/preview.jpg" preload="none" playsinline muted loop aria-label="A Unitree G1 walks backward as a person asks a question. A spoken answer plays while the robot keeps moving.">
+        <source src="static/videos/preview.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="wrap hero-inner">
+      <div class="intro">
+        <h1 id="title">
+          <span class="wordmark">Movens-<span>Live</span></span>
+          <span class="paper-title">Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion</span>
+        </h1>
+        <div class="actions">
+          <a class="action primary" id="watch" href="#video"><svg aria-hidden="true"><use href="#play"/></svg>Watch demo <span>06:58</span></a>
+          <a class="action more" href="#tasks">Explore tasks <svg aria-hidden="true"><use href="#down"/></svg></a>
+        </div>
+        <div class="credit">
+          <ul class="authors" aria-label="Authors">
+            <li>Tinghong Ye<sup>1</sup></li>
+            <li>Wendong Bu<sup>1</sup></li>
+            <li>Xinglei Pang<sup>1</sup></li>
+            <li>Zekai Li<sup>1</sup></li>
+            <li>Yujin Long<sup>1</sup></li>
+            <li>Zhiyuan Liu<sup>2</sup></li>
+            <li>Tao Ma<sup>3</sup></li>
+            <li>Juncheng Li<sup>1,&dagger;</sup></li>
+            <li>Jun Xiao<sup>1</sup></li>
+            <li>Yueting Zhuang<sup>1</sup></li>
+            <li>Siliang Tang<sup>1</sup></li>
+          </ul>
+          <ul class="affils" aria-label="Affiliations">
+            <li><sup>1</sup>Zhejiang University</li>
+            <li><sup>2</sup>Peking University</li>
+            <li><sup>3</sup>University of Chinese Academy of Sciences</li>
+          </ul>
+          <p class="author-note"><sup>&dagger;</sup>Corresponding author</p>
+        </div>
+      </div>
+      <div class="sample" aria-label="Short preview">
+        <div class="sample-text"><span id="speaker-name">User</span><span id="line">“Walk backwards.”</span></div>
+        <div class="sound-controls">
+          <button id="preview-play" type="button" aria-label="Play preview"><svg><use href="#play"/></svg></button>
+          <div class="waveform">
+            <svg aria-hidden="true" viewBox="0 0 600 36" preserveAspectRatio="none">
+              <defs><clipPath id="clip"><rect id="wave-fill" width="0" height="36"/></clipPath></defs>
+              <path id="signal" stroke="currentColor" stroke-width="2.2"/>
+              <use href="#signal" clip-path="url(#clip)" class="played"/>
+            </svg>
+            <input type="range" id="preview-seek" min="0" max="14.25" step=".05" value="0" aria-label="Seek preview">
+          </div>
+          <button id="preview-sound" type="button" aria-label="Unmute preview"><svg><use href="#muted"/></svg></button>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="method">
-    <div class="wrap">
-      <div class="prose">
-        <h2>Method</h2>
-        <p>Movens-Live couples a behavior-referenced architecture with cross-event transition learning, so that speech and whole-body motion come out of one continuous audiovisual stream.</p>
-        <ol class="points">
-          <li><b>Shared understanding, separate memories.</b> Speech and motion read one stream but judge which events call for their own response.</li>
-          <li><b>Behavior states as vocabulary tokens.</b> The robot's ongoing behavior is written back into the input, so each response is timed with it as reference.</li>
-          <li><b>Cross-event transition learning.</b> Unexecuted frames are kept across a state switch, so every change starts from the ongoing motion.</li>
+  <section class="wrap section" id="video">
+    <div class="heading">
+      <div>
+        <span class="eyebrow">01 &nbsp; / &nbsp; Demonstration</span>
+        <h2>What is full duplex?</h2>
+      </div>
+      <p>A person can ask a question in the middle of a movement. The robot can listen and answer out loud while it keeps walking. <a href="#video" data-seek="109.1">See it happen <svg aria-hidden="true"><use href="#play"/></svg></a></p>
+    </div>
+    <div class="demo-grid" id="sessions">
+      <div class="player" data-duration="418.45">
+        <video id="demo-video" controls playsinline preload="none" poster="static/images/demo_poster.jpg" aria-label="Complete subtitled G1 demonstration" src="static/videos/movens-live_demo.mp4">
+          <a href="static/videos/movens-live_demo.mp4">Download the demo</a>
+        </video>
+      </div>
+      <div class="playlist">
+        <h3 class="label">Chapters <span>06:58</span></h3>
+        <ol class="chapters" aria-label="Demo chapters">
+          <li><button data-time="10"><time>00:10</time>Continuous session</button></li>
+          <li><button data-time="125"><time>02:05</time>Turn-taking</button></li>
+          <li><button data-time="161.6"><time>02:41</time>Interruption</button></li>
+          <li><button data-time="220.5"><time>03:40</time>Backchannel</button></li>
+          <li><button data-time="265.5"><time>04:25</time>Pause</button></li>
+          <li><button data-time="321.7"><time>05:21</time>Hesitation</button></li>
+          <li><button data-time="378"><time>06:18</time>Third-party speech</button></li>
         </ol>
       </div>
-      <figure class="figure wide">
-        <a class="zoom" href="static/images/method_overview.webp" target="_blank" rel="noopener">
-          <img src="static/images/method_overview.webp" width="2000" height="659" loading="lazy" decoding="async" alt="Overview of Movens-Live: a shared backbone with separate speech and motion branches and memories, gated cross-attention, behavior-state tokens written back to the next packet, a reply gate, and a flow-matching motion generator that keeps unexecuted frames across state switches.">
-        </a>
-        <figcaption>Speech and motion share one stream understanding but keep separate memories linked by gated cross-attention (a), and the motion generator keeps unexecuted frames across state switches (b).</figcaption>
-      </figure>
     </div>
-  </section>
-
-  <section class="section" id="benchmark">
-    <div class="wrap">
-      <div class="prose">
-        <h2>Movens-Duplex benchmark</h2>
-        <p>Movens-Duplex is the first dataset and benchmark for humanoid full-duplex interaction: 260,197 continuous audiovisual sessions annotated with interaction events, speech, and whole-body motion. Its six event types form four categories, Initiate for turn-taking, Defer for pauses and hesitations, Switch for interruptions, and Preserve for backchannels and third-party speech. It jointly evaluates interaction decisions, response quality, and cross-event transition stability on 1,024 test sessions verified by human annotators.</p>
-      </div>
-      <figure class="figure narrow">
-        <a class="zoom" href="static/images/benchmark_tasks.webp" target="_blank" rel="noopener">
-          <img src="static/images/benchmark_tasks.webp" width="1600" height="1917" loading="lazy" decoding="async" alt="Motion tasks in Movens-Duplex grouped into Initiate, Defer, Switch, and Preserve, each row with real G1 and simulated frames, expected and failed responses, metrics, and behavior states.">
-        </a>
-        <figcaption>Each row shows one motion task with real G1 and simulated frames, expected and failed responses, metrics, and behavior states.</figcaption>
-      </figure>
+    <div class="film-note">
+      <span>Unitree G1 · Recorded demonstrations with subtitles. The opening preview uses prerecorded replies.</span>
+      <a data-figure href="static/images/real_session.webp">Session timeline <svg aria-hidden="true"><use href="#expand"/></svg></a>
     </div>
-  </section>
-
-  <section class="section" id="results">
-    <div class="wrap">
-      <div class="prose">
-        <h2>Results</h2>
-        <p>Against the strongest baselines, Movens-Live cuts the motion takeover rate on backchannels by <b>85.7%</b> and premature answers at hesitations by <b>35.7%</b>. Removing cross-event transition learning raises jerk at interruptions by <b>63.5%</b> relative to the full model.</p>
-      </div>
-      <figure class="figure wide">
-        <div class="slot">
-          <img src="static/images/key_results.png" width="2407" height="875" loading="lazy" decoding="async" alt="Key results on Movens-Duplex" onerror="this.parentNode.classList.add('is-empty'); this.remove();">
-          <span class="slot-text" aria-hidden="true">Key results figure</span>
+    <details class="compare">
+      <summary>How does this differ from taking turns?</summary>
+      <div class="timing">
+        <div class="track"><h3>Turn-based</h3><p>The user finishes speaking before the robot acts. A new question waits for the next turn.</p>
+          <div class="rows" role="img" aria-label="The user gives a command, the robot walks, then the user asks a question.">
+            <div><span style="--start:0%;--len:24%">Walk</span><span style="--start:73%;--len:27%">Question</span></div>
+            <div><span style="--start:24%;--len:49%">Walking</span></div>
+          </div>
         </div>
-        <figcaption>Key results on Movens-Duplex. Arrows start at the strongest baseline in (a)&ndash;(c), and (d)&ndash;(f) ablate the three designs.</figcaption>
-      </figure>
+        <div class="track"><h3>Full duplex</h3><p>The question can come while the robot walks. Speech and motion can overlap.</p>
+          <div class="rows" role="img" aria-label="The user asks a question and the robot replies, both while the robot is walking.">
+            <div><span style="--start:0%;--len:24%">Walk</span><span style="--start:35%;--len:33%">Question</span><span class="answer" style="--start:71%;--len:25%">Reply</span></div>
+            <div><span style="--start:24%;--len:76%">Walking</span></div>
+          </div>
+        </div>
+      </div>
+      <a data-figure href="static/images/teaser.webp">See the paper’s comparison <svg aria-hidden="true"><use href="#expand"/></svg></a>
+    </details>
+  </section>
+
+  <section class="dark" id="tasks">
+    <div class="wrap section">
+      <div class="heading">
+        <div><span class="eyebrow">02 &nbsp; / &nbsp; Task explorer</span><h2>Six interaction tasks</h2></div>
+        <p>“Jump right” changes the plan. “Indeed” leaves it in place. Explore four recordings per task and replay the cue that matters.</p>
+      </div>
+      <div id="task-tabs" role="group" aria-label="Choose an interaction task">
+        <button data-task="turn-taking">Turn-taking</button>
+        <button data-task="interruption" aria-pressed="true">Interruption</button>
+        <button data-task="backchannel">Backchannel</button>
+        <button data-task="pause">Pause</button>
+        <button data-task="hesitation">Hesitation</button>
+        <button data-task="third-party">Third-party speech</button>
+      </div>
+      <div class="task-view">
+        <div class="player" data-duration="13.8">
+          <video id="task-video" controls playsinline preload="none" aria-label="Peeling vegetables, then jumping right" poster="static/images/tasks/interruption-06.jpg" src="static/videos/tasks/interruption-06.mp4"></video>
+        </div>
+        <div class="task-story">
+          <div aria-live="polite" aria-atomic="true">
+            <div class="label" id="decision">Switch</div>
+            <h3 id="task-name">Change course mid-motion</h3>
+            <p id="task-description">A new request arrives while the robot is moving. Watch it switch from peeling vegetables to jumping right.</p>
+          </div>
+          <div id="tracks" aria-label="Annotated timing of speech and movement" role="img"></div>
+          <ol id="cues" aria-label="Replay a cue"></ol>
+        </div>
+      </div>
+      <div class="examples-head">
+        <h3 class="label" id="examples-label">Interruption examples</h3>
+        <div class="clip-links">
+          <a id="open-clip" href="static/videos/tasks/interruption-06.mp4" target="_blank" rel="noopener">Open clip <svg aria-hidden="true"><use href="#external"/></svg></a>
+          <a data-figure href="static/images/real_cases.webp">All 24 frames <svg aria-hidden="true"><use href="#expand"/></svg></a>
+        </div>
+      </div>
+      <div id="examples" role="group" aria-labelledby="examples-label"></div>
+      <noscript><p>Enable JavaScript to switch clips or <a href="static/images/real_cases.webp">view all tasks in Figure 9</a>.</p></noscript>
     </div>
   </section>
 
-  <section class="section" id="sessions">
-    <div class="wrap">
-      <div class="prose">
-        <h2>Real-world sessions</h2>
-        <p>The video contains four sessions for each interaction task and one continuous 114.6-second session that chains all six tasks. A SONIC controller executes the generated whole-body motion while the answers are spoken.</p>
+  <section class="wrap section" id="method">
+    <div class="heading">
+      <div><span class="eyebrow">03 &nbsp; / &nbsp; Method</span><h2>One stream, two outputs</h2></div>
+      <p>Movens-Live processes audio and video every 0.4 seconds. A question can trigger a spoken reply while the body continues its current movement.</p>
+    </div>
+    <details class="abstract" id="abstract">
+      <summary>Read the abstract</summary>
+        <p>Humanoid robots have shown significant promise for homes and public spaces, where they must keep understanding people while speaking and moving. However, current methods face critical limitations in such interaction, including reliance on pre-segmented instructions, deciding when to respond from speech alone, and a lack of motion continuity across interaction events. To address these challenges, we propose <b>Movens-Live</b>, an end-to-end humanoid full-duplex model that generates concurrent speech and whole-body motion from a continuous audiovisual stream. Specifically, we begin by designing shared understanding and separate memories, so speech and motion each identify external events calling for their response. Building on these memories, we further write behavior states back into the input as vocabulary tokens, so Movens-Live times each response with its ongoing behavior as reference. For mid-motion state switches, we then propose a cross-event transition learning strategy that keeps unexecuted frames, so every change starts from the ongoing motion. Furthermore, we build <b>Movens-Duplex</b>, the first dataset and benchmark for humanoid full-duplex interaction, jointly evaluating interaction decisions, response quality, and cross-event transition stability. Extensive experiments on Movens-Duplex demonstrate that Movens-Live reduces the motion takeover rate on backchannels by <b>85.7%</b>, premature answers at hesitations by <b>35.7%</b>, and jerk at interruptions by <b>63.5%</b>. These results mark a step toward interaction intelligence, whose defining dimension is time.</p>
+    </details>
+    <div class="mechanism">
+      <div class="steps" role="group" aria-label="Explore the architecture">
+        <button data-focus="memories"><span>01</span><strong>Separate memories</strong>Speech and motion share a view of the scene. Each keeps its own history and can consult the other.</button>
+        <button data-focus="state"><span>02</span><strong>Behavior feedback</strong>The next input includes a token for the robot’s current behavior. This helps time a reply or a change of motion.</button>
+        <button data-focus="transition"><span>03</span><strong>Motion transitions</strong>At a switch, the model keeps ten planned frames so the next movement starts from the pose already in progress.</button>
       </div>
-      <figure class="figure wide">
-        <a class="zoom" href="static/images/real_session.webp" target="_blank" rel="noopener">
-          <img src="static/images/real_session.webp" width="1800" height="1296" loading="lazy" decoding="async" alt="Timeline of a continuous real-world session with the speech of the user, a third party, and the robot, and ten numbered frames of the Unitree G1.">
+      <figure>
+        <a data-figure class="diagram" href="static/images/method_overview.webp">
+          <img src="static/images/method_overview.webp" alt="Architecture of Movens-Live. Gated cross-attention connects speech and motion branches, with behavior feedback and cross-event motion generation." width="2000" height="659" loading="lazy">
+          <span id="focus-frame" aria-hidden="true"></span>
         </a>
-        <figcaption>A continuous 114.6-second session. Task segments and the speech of the user, a third party, and the robot on top, frames at the numbered times below.</figcaption>
-      </figure>
-      <figure class="figure mid">
-        <a class="zoom" href="static/images/real_cases.webp" target="_blank" rel="noopener">
-          <img src="static/images/real_cases.webp" width="1600" height="1839" loading="lazy" decoding="async" alt="Grid of 24 frames of the Unitree G1, four for each of turn-taking, interruption, backchannel, pause, hesitation, and third-party speech, each with its instruction.">
-        </a>
-        <figcaption>One frame from each of the 24 recorded task sessions, taken while the robot executes the final request.</figcaption>
+        <figcaption>Full-duplex architecture and cross-event transition learning
+          <a data-figure href="static/images/method_overview.webp">Enlarge <svg aria-hidden="true"><use href="#expand"/></svg></a>
+        </figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="section" id="bibtex">
-    <div class="wrap">
-      <div class="prose">
-        <h2>BibTeX</h2>
+  <section id="benchmark">
+    <div class="wrap section benchmark-grid">
+      <div class="dataset">
+        <span class="eyebrow">04 &nbsp; / &nbsp; Benchmark</span>
+        <h2>Movens-Duplex</h2>
+        <p>The dataset contains <strong>260,197</strong> continuous audiovisual sessions. Each pairs interaction events with speech and whole-body motion.</p>
+        <p>Human annotators verified <strong>1,024</strong> test sessions. Each has one speech task and one motion task. The benchmark measures when the robot responds, the quality of that response and how smoothly it changes motion.</p>
+        <a data-figure href="static/images/benchmark_tasks.webp">View task definitions <svg aria-hidden="true"><use href="#expand"/></svg></a>
       </div>
-      <!-- BIBTEX: replace XXXX.XXXXX with the arXiv ID once it exists. -->
-      <div class="bibtex">
-        <button type="button" class="copy-btn" id="copy-bibtex">Copy</button>
-        <pre><code id="bibtex-code"><span class="bl">@article{ye2026movenslive,</span
-><span class="bl">  title   = {Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion},</span
-><span class="bl">  author  = {Ye, Tinghong and Bu, Wendong and Pang, Xinglei and Li, Zekai and Long, Yujin and Liu, Zhiyuan and Ma, Tao and Li, Juncheng and Xiao, Jun and Zhuang, Yueting and Tang, Siliang},</span
-><span class="bl">  journal = {arXiv preprint arXiv:XXXX.XXXXX},</span
-><span class="bl">  year    = {2026}</span
-><span class="bl">}</span></code></pre>
-      </div>
+      <figure class="distribution">
+        <h3>Test sessions by task</h3>
+        <table>
+          <thead><tr><th scope="col">Task</th><th scope="col" class="speech">Speech</th><th scope="col" class="motion">Motion</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Turn-taking</th><td>169</td><td>133</td></tr>
+            <tr><th scope="row">Interruption</th><td>120</td><td>332</td></tr>
+            <tr><th scope="row">Backchannel</th><td>225</td><td>197</td></tr>
+            <tr><th scope="row">Pause</th><td>158</td><td>133</td></tr>
+            <tr><th scope="row">Hesitation</th><td>133</td><td>200</td></tr>
+            <tr><th scope="row">Third-party speech</th><td>219</td><td>29</td></tr>
+          </tbody>
+        </table>
+        <figcaption>Both columns cover the same 1,024 sessions. <a href="static/movens-live.pdf#page=14" target="_blank" rel="noopener">Table 9 <svg aria-hidden="true"><use href="#external"/></svg></a></figcaption>
+      </figure>
     </div>
   </section>
 
+  <section class="wrap section" id="results">
+    <div class="heading">
+      <div><span class="eyebrow">05 &nbsp; / &nbsp; Results</span><h2>Timing and motion quality</h2></div>
+      <p>On Movens-Duplex, the model makes fewer unwanted switches, waits longer for a speaker to finish and moves more smoothly through interruptions.</p>
+    </div>
+    <div class="findings">
+      <article><h3>Unwanted motion changes</h3>
+        <p>When a person gives a brief acknowledgment, how often does it take over the motion?</p>
+        <strong>85.7% lower</strong>
+        <div>31.98% &nbsp;→&nbsp; 4.57%</div>
+        <small>Compared with TextOp · Table 2</small>
+      </article>
+      <article><h3>Premature answers</h3>
+        <p>How often does the robot answer before a hesitant speaker finishes the question?</p>
+        <strong>35.7% lower</strong>
+        <div>73.68% &nbsp;→&nbsp; 47.37%</div>
+        <small>Compared with Venus · Table 2</small>
+      </article>
+      <article><h3>Jerk after interruptions</h3>
+        <p>How abruptly does acceleration change when the robot switches to a new movement?</p>
+        <strong>63.5% lower</strong>
+        <div>291.58 &nbsp;→&nbsp; 106.40 m/s³</div>
+        <small>Compared with no transition training · Table 8</small>
+      </article>
+    </div>
+    <figure class="results-figure">
+      <a data-figure href="static/images/key_results.png"><img src="static/images/key_results.png" alt="Six plots comparing interaction timing and motion quality with baselines and ablations of cross-attention, behavior tokens and transition learning." width="2407" height="875" loading="lazy"></a>
+      <figcaption>Benchmark comparisons (a–c) and ablation studies (d–f)
+        <a data-figure href="static/images/key_results.png">Enlarge <svg aria-hidden="true"><use href="#expand"/></svg></a>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="dark" id="bibtex">
+    <div class="wrap section">
+      <div class="cite-head">
+        <div><span class="eyebrow">06 &nbsp; / &nbsp; Citation</span><h2>BibTeX</h2></div>
+        <button type="button" class="action" id="copy-bibtex"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copy BibTeX</span></button>
+      </div>
+      <pre><code id="bibtex-code">@misc{ye2026movenslive,
+  title  = {Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion},
+  author = {Ye, Tinghong and Bu, Wendong and Pang, Xinglei and Li, Zekai and Long, Yujin and Liu, Zhiyuan and Ma, Tao and Li, Juncheng and Xiao, Jun and Zhuang, Yueting and Tang, Siliang},
+  year   = {2026},
+  url    = {https://movens-live.github.io/}
+}</code></pre>
+      <div class="resources">
+        <a href="static/movens-live.pdf" target="_blank" rel="noopener">Read paper <svg aria-hidden="true"><use href="#external"/></svg></a>
+        <a href="static/videos/movens-live_demo.mp4" download>Download demo <svg aria-hidden="true"><use href="#down"/></svg></a>
+        <span>Code, weights and Movens-Duplex data coming soon</span>
+      </div>
+    </div>
+  </section>
 </main>
-
-<footer class="footer">
-  <div class="wrap">Zhejiang University &middot; Peking University &middot; University of Chinese Academy of Sciences</div>
+<footer class="dark">
+  <div class="wrap bar"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#wave"/></svg>Movens-Live</a><a class="back" href="#top">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a></div>
 </footer>
 
-<script src="static/js/main.js"></script>
+<template id="controls">
+  <button class="cover" type="button" aria-label="Play"><svg aria-hidden="true"><use href="#play"/></svg></button>
+  <div class="controls">
+    <button class="toggle" type="button" aria-label="Play"><svg><use href="#play"/></svg></button>
+    <time class="elapsed">00:00</time>
+    <div class="rail"><input type="range" min="0" max="1" value="0" step=".05" aria-label="Seek video"></div>
+    <time class="duration"></time>
+    <button class="sound" type="button" aria-label="Mute"><svg><use href="#speaker"/></svg></button>
+    <button class="full" type="button" aria-label="Enter fullscreen"><svg><use href="#expand"/></svg></button>
+  </div>
+  <div class="error" role="status" hidden>Playback unavailable. <a>Open video</a></div>
+</template>
+<dialog id="viewer" aria-label="Paper figure">
+  <div class="viewer-tools">
+    <button id="fit" type="button">Actual size</button>
+    <a id="original" target="_blank" rel="noopener">Open image <svg aria-hidden="true"><use href="#external"/></svg></a>
+    <button id="dismiss" type="button" aria-label="Close image"><svg><use href="#close"/></svg></button>
+  </div>
+  <div class="canvas"><img alt=""></div>
+</dialog>
 </body>
 </html>
