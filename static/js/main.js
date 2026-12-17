@@ -209,6 +209,10 @@
   const cues = $('#cues');
   const cueLabels = {user:'User', motion:'Robot', change:'Change', feedback:'Feedback', gap:'Wait', other:'Other voice'};
   const tracks = $('#tracks');
+  // All clips and posters in the gallery share the initial video's revision.
+  const mediaVersion = new URL(task.src).search;
+  const clipFile = name => 'static/videos/tasks/' + name + '.mp4' + mediaVersion;
+  const posterFile = name => 'static/images/tasks/' + name + '.jpg' + mediaVersion;
   function showTiming(clip) {
     const names = ['User', 'Motion', 'Other voice'];
     tracks.replaceChildren();
@@ -244,12 +248,13 @@
     if (clip !== selected) {
       selected = clip;
       task.setAttribute('aria-label', clip.title);
-      $('#open-clip').href = 'static/videos/tasks/' + name + '.mp4';
+      const source = clipFile(name);
+      $('#open-clip').href = source;
       task.parentElement.dataset.duration = clip.duration;
-      if (task.getAttribute('src') !== 'static/videos/tasks/' + name + '.mp4') {
+      if (task.getAttribute('src') !== source) {
         task.pause();
-        task.poster = 'static/images/tasks/' + name + '.jpg';
-        task.src = 'static/videos/tasks/' + name + '.mp4';
+        task.poster = posterFile(name);
+        task.src = source;
         task.load();
       }
       showTiming(clip);
@@ -290,7 +295,7 @@
     group.clips.forEach((clip, i) => {
       const button = document.createElement('button');
       button.innerHTML = '<span class="thumb"><img alt="" width="1280" height="720" loading="lazy"><time></time><svg aria-hidden="true"><use href="#play"/></svg></span><span class="clip-title"></span>';
-      $('img', button).src = 'static/images/tasks/' + key + '-' + clip.id + '.jpg';
+      $('img', button).src = posterFile(key + '-' + clip.id);
       $('time', button).textContent = time(Math.round(clip.duration));
       $('.clip-title', button).textContent = clip.title;
       button.setAttribute('aria-label', 'Play ' + clip.title);
@@ -306,6 +311,13 @@
     if (tab.getAttribute('aria-pressed') !== 'true') selectTask(tab);
   });
   selectTask($('#task-tabs [aria-pressed=true]'));
+  $('.example-link').onclick = event => {
+    const tab = tabs.find(button => button.dataset.task === event.currentTarget.dataset.group);
+    if (tab && tab.getAttribute('aria-pressed') !== 'true') {
+      task.pause();
+      selectTask(tab);
+    }
+  };
   sync(task, updateCues);
 
   // Link the three explanations to the corresponding regions of the paper figure.
@@ -320,28 +332,67 @@
       bringIntoView(figure);
     };
   });
-  $$('.distribution td').forEach(cell =>
-    cell.style.setProperty('--bar', +cell.textContent / 332));
 
+  // All the detail views use the original image, including its printed labels.
   const viewer = $('#viewer');
-  const canvas = $('.canvas');
-  const image = $('img', canvas);
-  function fit(actual) {
-    canvas.classList.toggle('actual',actual);
-    $('#fit').textContent = actual ? 'Fit to screen' : 'Actual size';
-    canvas.scrollTo(0,0);
+  const canvas = $('.canvas', viewer);
+  const crop = $('.crop', viewer);
+  const image = $('img', crop);
+  const views = $$('#figure-views button');
+  const note = $('#view-note');
+  let regionIndex = 0;
+  let actual = false;
+  function sizeImage() {
+    if (!viewer.open || !image.naturalWidth) return;
+    const [left, top, width, height] = views[regionIndex].dataset.region.split(' ').map(Number);
+    const w = image.naturalWidth;
+    const h = image.naturalHeight;
+    const fit = Math.min((canvas.clientWidth - 24) / (width * w), (canvas.clientHeight - 24) / (height * h));
+    // The timeline is much wider than a phone. Allow horizontal panning there.
+    const timeline = views[regionIndex].hasAttribute('data-timeline');
+    const scale = actual ? 1 : Math.min(1, timeline ? Math.max(fit, 980 / w) : fit);
+    $('em', note).hidden = !timeline || w * scale <= canvas.clientWidth;
+    crop.style.width = w * width * scale + 'px';
+    crop.style.height = h * height * scale + 'px';
+    image.style.width = w * scale + 'px';
+    image.style.transform = 'translate(' + (-left * 100) + '%, ' + (-top * 100) + '%)';
   }
+  function showRegion(index, zoom = false) {
+    regionIndex = index;
+    actual = zoom;
+    views.forEach((button, i) => button.setAttribute('aria-pressed', String(!zoom && i === index)));
+    note.hidden = zoom || $('#figure-views').hidden;
+    $('span', note).textContent = views[index].dataset.note;
+    canvas.classList.toggle('actual', zoom);
+    $('#fit').textContent = zoom ? 'Fit to screen' : 'Actual size';
+    sizeImage();
+    canvas.scrollTo(0, 0);
+  }
+  views.forEach((button, i) => { button.onclick = () => showRegion(i); });
+  image.onload = sizeImage;
+  if ('ResizeObserver' in window) new ResizeObserver(sizeImage).observe(canvas);
+  else window.addEventListener('resize', sizeImage);
   if (viewer.showModal) $$('[data-figure]').forEach(link => {
     link.onclick = e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
-      image.alt = $('img', link)?.alt || link.textContent.trim();
+      const thumb = $('img', link.closest('figure') || link);
+      image.alt = thumb?.alt || link.textContent.trim();
       image.src = $('#original').href = link.href;
+      $('#figure-views').hidden = !link.closest('#overview');
       viewer.showModal();
-      fit(false);
+      showRegion(0);
     };
   });
-  $('#fit').onclick = image.onclick = () => fit(!canvas.classList.contains('actual'));
+  $('#fit').onclick = () => showRegion(0, !actual);
+  image.onclick = event => {
+    if (actual) return showRegion(0);
+    const rect = image.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width;
+    const y = (event.clientY - rect.top) / rect.height;
+    showRegion(0, true);
+    canvas.scrollTo(x * image.naturalWidth - canvas.clientWidth / 2, y * image.naturalHeight - canvas.clientHeight / 2);
+  };
   $('#dismiss').onclick = () => viewer.close();
   viewer.onclick = e => { if (e.target === viewer || e.target === canvas) viewer.close(); };
 

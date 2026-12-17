@@ -31,10 +31,11 @@ For seeking directly into large videos before the full file has loaded, use a st
 
 - `index.html` contains the paper, author list, chapter markers and citation.
 - `static/js/tasks.js` defines clips, speech and motion intervals and seek points.
-- `static/js/main.js` handles the players, navigation and interactive figures.
+- `static/js/main.js` handles the players, navigation and [Figure 1 detail views](https://movens-live.github.io/#overview).
+- `static/js/distribution.js` draws two linked [distributions of the test sessions](https://movens-live.github.io/#benchmark) from the accessible table in the page.
 - `static/css/style.css` contains the responsive layout and motion preferences.
 - `static/videos/tasks/` and `static/images/tasks/` pair videos and posters by filename.
-- `static/fonts/` contains Manrope and its SIL Open Font License.
+- `static/fonts/` contains Newsreader and Source Sans 3 with their SIL Open Font Licenses.
 
 ## Citation
 
