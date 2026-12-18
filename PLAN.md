@@ -47,3 +47,9 @@ Stage 3 passed local checks after allowing more room for the longest affiliation
 The second stage is complete. Five items fit in a single row on desktop screens. Narrow layouts place the two disabled entries on a second row. Verification is underway.
 
 The third stage passed local checks. The resource links, empty buttons and navigation are ready for Pages.
+
+## Paper credits
+
+Compare the paper versions, update the byline and five institution marks, then check the citation and the responsive layout before publishing.
+
+The PDF comparison, citation review and browser tests passed. The page is ready for publication.

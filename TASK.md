@@ -27,3 +27,7 @@ Put the 11 authors directly under the title, with commas, affiliation numbers an
 ## Dataset and benchmark
 
 Show distinct Dataset and Benchmark entries with no destinations. Both should be legible and inactive. Use the official Hugging Face icon for the published weights. Keep the section navigation, author credits and media intact.
+
+## Paper credits
+
+List Qizhou Wang of Unitree Robotics and Yunfei Li of Ant Group between Tao Ma and Juncheng Li. Add both companies to Tinghong Ye’s affiliations. Preserve the existing institutions, the corresponding author and the paper body. Match the credits in the linked paper and citation.

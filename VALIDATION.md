@@ -52,3 +52,9 @@ The 17-width navigation and layout suite passed, including task switching, figur
 Check that Dataset and Benchmark are disabled, have no URLs and do not change the scroll position or location on click. Verify the three live links, keyboard order, title credits, institution seals, media controls and section navigation. Check the five labels and icons for overlap on phones and desktops.
 
 Chrome checked the resource layout at 56 widths from 320 to 2560 pixels. Both disabled controls in each location had no URL. Clicking them left the location and scroll position unchanged. Keyboard navigation skipped them. The three live links and two placeholders also rendered with JavaScript disabled. The navigation, gallery, player, figure and citation checks passed.
+
+## Paper credits
+
+Compare every page outside the author block with the previous PDF. Check the order of all 13 authors, their superscripts and the five institution links. Inspect phone and desktop layouts, then verify the deployed assets.
+
+The pixel comparisons passed. Chrome showed no overlaps from 320 to 2560 pixels and preserved the two unlinked data badges.

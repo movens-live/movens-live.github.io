@@ -47,3 +47,9 @@ Verified the corresponding author update on Pages. The resource button and secti
 Replaced the old resource shortcut with separate Dataset and Benchmark controls. Neither has a destination. Checked the initial render at desktop and phone widths. The next check covers pointer and keyboard behavior.
 
 All local checks passed. Dataset and Benchmark remain inactive until their individual destinations are supplied. The corresponding author remains Siliang Tang and the section link in the top bar still reaches Movens-Duplex.
+
+## Paper credits
+
+Confirmed both spellings against the cited papers. Compared the revised PDFs with their respective originals. All 30 pages of each matched outside the first-page byline.
+
+Added the Unitree Robotics and Ant Group marks. Chrome verified 13 names and five institutions at 56 widths. Keyboard controls, all six task links, video alignment and citation checks passed.
