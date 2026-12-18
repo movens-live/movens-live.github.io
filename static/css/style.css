@@ -134,10 +134,6 @@ sup { position:relative; top:-.56em; vertical-align:baseline; font-size:.63em; c
 }
 .artifacts svg { width:1.07em; height:1.07em; stroke-width:2 }
 .artifacts img { width:1.38em; height:1.38em; margin-inline:-.08em }
-.artifacts button:disabled {
-  cursor:default; background:#192125; color:#c6cfd1; border:1px solid #576368;
-  -webkit-text-fill-color:currentColor; opacity:1;
-}
 .artifacts a:first-child { background:var(--mint) }
 .artifacts a:hover,.artifacts a:focus-visible { background:#b5f7e6 }
 .artifacts a:first-child:hover,.artifacts a:first-child:focus-visible { background:#d5fff3 }
@@ -339,7 +335,6 @@ figure a:has(img) { cursor:zoom-in }
 #copy-bibtex { min-height:44px; font-size:14px }
 pre { white-space:pre-wrap; overflow-wrap:anywhere; margin-top:35px; padding-block:26px; border-block:1px solid var(--rule); font:400 14px/1.8 var(--mono); color:#ccd7d9 }
 .resources { margin-top:28px; flex-wrap:wrap; gap:28px; font-size:15px }
-.resources button:disabled { cursor:default; font-weight:500; color:#b7c2c5; -webkit-text-fill-color:currentColor; opacity:1 }
 footer { border-top:1px solid var(--rule) }
 footer .bar { min-height:92px }
 .back { color:#bcc6c8; font-size:14px }
