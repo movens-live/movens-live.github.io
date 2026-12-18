@@ -93,7 +93,7 @@ h3 { font-size:24px; line-height:1.22; letter-spacing:-.025em; font-weight:600 }
 .wordmark .live { color:#9bebd7 }
 .emblem { width:.94em; height:.81em; margin-top:-.15em; transition:transform .18s ease-out }
 .paper-title {
-  display:block; font:400 clamp(21px,2.04vw,30.5px)/1.32 var(--sans);
+  display:block; font:400 clamp(21px,2.04vw,30.5px)/1.32 Newsreader, var(--sans);
   margin-top:14px; color:#e0e7e7; letter-spacing:-.012em; text-wrap:balance;
 }
 .paper-title span:first-child { display:block }
