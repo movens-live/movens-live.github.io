@@ -37,3 +37,13 @@ Stage 1 complete. The baseline cover put the demo first and listed the authors l
 Stage 2 complete. The three university names and seals now follow the byline. The four links share a row on wide screens and use two columns on phones. Stage 3 in progress.
 
 Stage 3 passed local checks after allowing more room for the longest affiliation on narrow screens. All three implementation stages are complete.
+
+## Separate data resources
+
+1. Check existing destinations and the corresponding author. Complete on the published page.
+2. Separate the data buttons and adapt the layout for five items. In progress.
+3. Verify disabled behavior, keyboard order and responsive layout, then deploy and verify the public build.
+
+The second stage is complete. Five items fit in a single row on desktop screens. Narrow layouts place the two disabled entries on a second row. Verification is underway.
+
+The third stage passed local checks. The resource links, empty buttons and navigation are ready for Pages.

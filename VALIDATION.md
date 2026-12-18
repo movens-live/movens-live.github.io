@@ -46,3 +46,9 @@ Compare the 11 names and affiliation markers to page 1. Verify the three seals l
 The first pass caught a long affiliation overflowing its column on small screens. The revised grid reserves enough space for the full name. Chrome passed the cover checks at 50 widths from 320 to 2560 pixels. The lowest text-to-background contrast among the four resource links was 12.95:1. Keyboard navigation reached the links in order and opened the benchmark. The links and seals also rendered with JavaScript disabled.
 
 The 17-width navigation and layout suite passed, including task switching, figure viewing and citation copy. Verified the six links from the benchmark to example clips at 390 and 1440 pixels. The demo and task controls remained centered through pause, seeking and fullscreen. Phone checks used browser emulation with speaker output disabled.
+
+## Separate data resources
+
+Check that Dataset and Benchmark are disabled, have no URLs and do not change the scroll position or location on click. Verify the three live links, keyboard order, title credits, institution seals, media controls and section navigation. Check the five labels and icons for overlap on phones and desktops.
+
+Chrome checked the resource layout at 56 widths from 320 to 2560 pixels. Both disabled controls in each location had no URL. Clicking them left the location and scroll position unchanged. Keyboard navigation skipped them. The three live links and two placeholders also rendered with JavaScript disabled. The navigation, gallery, player, figure and citation checks passed.

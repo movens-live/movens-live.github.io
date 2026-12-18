@@ -21,7 +21,7 @@
 
   <meta name="theme-color" content="#090e10">
   <link rel="icon" href="static/images/favicon.svg?v=7e15321459" type="image/svg+xml">
-  <link rel="stylesheet" href="static/css/style.css?v=c192a90736">
+  <link rel="stylesheet" href="static/css/style.css?v=3efcecd075">
   <script src="static/js/tasks.js?v=544c8c5e3e" defer></script>
   <script src="static/js/distribution.js?v=a1d172550a" defer></script>
   <script src="static/js/main.js?v=6b48703be2" defer></script>
@@ -34,13 +34,12 @@
     <path d="M5 2h9l5 5v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1ZM14 2v6h5M8 12h7m-7 4h5"/>
   </symbol>
   <symbol id="source" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
-  <symbol id="weights" viewBox="0 0 24 24">
-    <path d="m12 1 5.5 2.8v6L12 12.6 6.5 9.8v-6L12 1ZM6.5 3.8 12 6.6l5.5-2.8M12 6.6v6M6.5 9.8 1 12.6v6l5.5 2.8 5.5-2.8 5.5 2.8 5.5-2.8v-6l-5.5-2.8M1 12.6l5.5 2.8 5.5-2.8 5.5 2.8 5.5-2.8M6.5 15.4v6M12 12.6v6m5.5-3.2v6"/>
+  <symbol id="dataset" viewBox="0 0 24 24">
+    <ellipse cx="12" cy="5.5" rx="8.5" ry="3.5"/>
+    <path d="M3.5 5.5v13c0 1.93 3.8 3.5 8.5 3.5s8.5-1.57 8.5-3.5v-13M3.5 12c0 1.93 3.8 3.5 8.5 3.5s8.5-1.57 8.5-3.5"/>
   </symbol>
-  <symbol id="chart" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-    <rect x="2" y="12" width="5" height="9" rx="1"/>
-    <rect x="9.5" y="3" width="5" height="18" rx="1"/>
-    <rect x="17" y="8" width="5" height="13" rx="1"/>
+  <symbol id="trophy" viewBox="0 0 24 24">
+    <path d="M6 3h12v5c0 4-2.7 7-6 7s-6-3-6-7V3ZM6 5H2c0 4.5 1.7 7 5.2 7M18 5h4c0 4.5-1.7 7-5.2 7M12 15v3m-4 3c2 0 4-1.5 4-3 0 1.5 2 3 4 3H8Z"/>
   </symbol>
   <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
   <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.6a1 1 0 0 1 1.5-.87l13 7.4a1 1 0 0 1 0 1.74l-13 7.4A1 1 0 0 1 6 19.4Z"/></symbol>
@@ -131,8 +130,9 @@
         <div class="artifacts" role="group" aria-label="Research resources">
           <a href="static/movens-live.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#paper"/></svg>Paper</a>
           <a href="https://github.com/yediong/Movens-Live" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#source"/></svg>Code</a>
-          <a href="https://huggingface.co/Tinghong-Ye66/Movens-Live" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#weights"/></svg>Model weights</a>
-          <a href="#benchmark"><svg aria-hidden="true"><use href="#chart"/></svg>Benchmark</a>
+          <a href="https://huggingface.co/Tinghong-Ye66/Movens-Live" target="_blank" rel="noopener"><img src="static/images/huggingface.svg" alt="" width="24" height="24">Model weights</a>
+          <button type="button" disabled><svg aria-hidden="true"><use href="#dataset"/></svg>Dataset</button>
+          <button type="button" disabled><svg aria-hidden="true"><use href="#trophy"/></svg>Benchmark</button>
         </div>
         <div class="actions">
           <a class="action primary" id="watch" href="#video"><svg aria-hidden="true"><use href="#play"/></svg>Watch demo <span>06:58</span></a>
@@ -366,7 +366,8 @@
         <a href="static/movens-live.pdf" target="_blank" rel="noopener">Read paper <svg aria-hidden="true"><use href="#external"/></svg></a>
         <a href="https://github.com/yediong/Movens-Live" target="_blank" rel="noopener">Code <svg aria-hidden="true"><use href="#external"/></svg></a>
         <a href="https://huggingface.co/Tinghong-Ye66/Movens-Live" target="_blank" rel="noopener">Model weights <svg aria-hidden="true"><use href="#external"/></svg></a>
-        <span>Movens-Duplex data have not yet been released.</span>
+        <button type="button" disabled>Dataset</button>
+        <button type="button" disabled>Benchmark</button>
       </div>
     </div>
   </section>

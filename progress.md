@@ -39,3 +39,11 @@ Confirmed the published page matches the local branch. Compared the current desk
 Compared three button treatments on the dark preview. The selected design uses a mint paper link and white links to code, inference weights and the benchmark, with playback below. Reviewed the labels, marks and author line breaks on the desktop, tablet and phone renders. Next, test navigation and playback.
 
 The first navigation run identified an overflow in the third affiliation column. Widening that column resolved it. All 50 cover sizes and the existing interaction suites passed. The local paper matches the supplied PDF and the media files are unchanged. The verified build is ready for Pages.
+
+### Separate data resources
+
+Verified the corresponding author update on Pages. The resource button and section navigation both led to the benchmark description. Keep the navigation link and reserve two independent places for the data URLs.
+
+Replaced the old resource shortcut with separate Dataset and Benchmark controls. Neither has a destination. Checked the initial render at desktop and phone widths. The next check covers pointer and keyboard behavior.
+
+All local checks passed. Dataset and Benchmark remain inactive until their individual destinations are supplied. The corresponding author remains Siliang Tang and the section link in the top bar still reaches Movens-Duplex.

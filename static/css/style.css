@@ -125,14 +125,19 @@ sup { position:relative; top:-.56em; vertical-align:baseline; font-size:.63em; c
 }
 
 .artifacts {
-  display:flex; align-items:center; gap:clamp(8px,.75vw,13px); margin-top:30px;
-  color:#0b1717; font:600 clamp(15px,1.22vw,18px)/1.2 var(--sans);
+  display:flex; align-items:center; gap:clamp(7px,.63vw,10px); margin-top:30px;
+  color:#0b1717; font:600 clamp(15px,1.17vw,17.5px)/1.2 var(--sans);
 }
-.artifacts a {
+.artifacts > * {
   display:inline-flex; justify-content:center; align-items:center; white-space:nowrap;
-  min-height:46px; gap:.53em; padding:0 1.15em; border-radius:99px; background:#f8faf9;
+  min-height:46px; gap:.48em; padding:0 .87em; border-radius:99px; background:#f8faf9;
 }
 .artifacts svg { width:1.07em; height:1.07em; stroke-width:2 }
+.artifacts img { width:1.38em; height:1.38em; margin-inline:-.08em }
+.artifacts button:disabled {
+  cursor:default; background:#192125; color:#c6cfd1; border:1px solid #576368;
+  -webkit-text-fill-color:currentColor; opacity:1;
+}
 .artifacts a:first-child { background:var(--mint) }
 .artifacts a:hover,.artifacts a:focus-visible { background:#b5f7e6 }
 .artifacts a:first-child:hover,.artifacts a:first-child:focus-visible { background:#d5fff3 }
@@ -334,7 +339,7 @@ figure a:has(img) { cursor:zoom-in }
 #copy-bibtex { min-height:44px; font-size:14px }
 pre { white-space:pre-wrap; overflow-wrap:anywhere; margin-top:35px; padding-block:26px; border-block:1px solid var(--rule); font:400 14px/1.8 var(--mono); color:#ccd7d9 }
 .resources { margin-top:28px; flex-wrap:wrap; gap:28px; font-size:15px }
-.resources span { margin-left:auto; font-size:14px; color:var(--muted) }
+.resources button:disabled { cursor:default; font-weight:500; color:#b7c2c5; -webkit-text-fill-color:currentColor; opacity:1 }
 footer { border-top:1px solid var(--rule) }
 footer .bar { min-height:92px }
 .back { color:#bcc6c8; font-size:14px }
@@ -380,7 +385,7 @@ dialog::backdrop { background:#02080ae6 }
   .hero-film { width:53% }
   .intro { width:58% }
   .sample { width:40% }
-  .artifacts a { min-height:44px; padding-inline:.82em }
+  .artifacts > * { min-height:44px; padding-inline:.65em; gap:.4em }
   .affils { gap:1.5vw; font-size:14px }
   .seal { width:43px }
   .author-note { font-size:13px }
@@ -401,8 +406,10 @@ dialog::backdrop { background:#02080ae6 }
   .affils { display:grid; grid-template-columns:1fr 1fr minmax(9.75em,1fr); max-width:400px; text-align:center; gap:0; font-size:13px }
   .affils a { flex-direction:column; gap:7px; text-wrap:balance }
 }
-@media (min-width:721px) and (max-width:990px), (max-width:540px) {
-  .artifacts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); max-width:360px; margin-top:23px }
+@media (min-width:721px) and (max-width:1150px), (max-width:640px) {
+  .artifacts { flex-wrap:wrap; max-width:410px; margin-top:23px }
+  .artifacts > * { flex:1 0 auto }
+  .artifacts > :nth-child(n+4) { flex-basis:45% }
 }
 @media (max-width:920px) {
   body { font-size:16px }
@@ -441,7 +448,6 @@ dialog::backdrop { background:#02080ae6 }
   .steps button,.findings p { font-size:14px }
   .findings { margin:36px 0 }
   .findings article div { font-size:13px }
-  .resources span { width:100%; margin:0 }
 }
 @media (max-width:720px) {
   :root { --bar-h:58px; --edge:5.2vw }
@@ -527,16 +533,16 @@ dialog::backdrop { background:#02080ae6 }
   #copy-bibtex { min-height:40px; font-size:13px }
   pre { font-size:12px; margin-top:23px }
   .resources { gap:16px; font-size:14px }
-  .resources span { font-size:13px }
   footer .bar { min-height:77px }
 }
 @media (max-width:370px) {
   .primary span { display:none }
+  .artifacts { font-size:14px; gap:6px }
 }
 @media (max-width:390px) {
   #task-tabs button { font-size:14px }
   .chapters button { font-size:14px; gap:6px }
-  .artifacts a { padding-inline:.45em; gap:.4em }
+  .artifacts > * { padding-inline:.4em; gap:.35em }
   .bar { gap:7px }
 }
 @media (prefers-reduced-motion: reduce) {
