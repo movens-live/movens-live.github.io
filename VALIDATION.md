@@ -38,3 +38,11 @@ Check the control center on the poster, after playback and seek, in fullscreen a
 Verify source and weight destinations from the header and citation section. Check mobile widths, keyboard navigation, old release text and media behavior on the published page.
 
 Local verification passed at 17 widths from 320 to 1920 pixels. The two artifact destinations appeared in both locations. The three README links selected the correct clip and the media controls, task switching, figure viewer and citation copy checks passed.
+
+## Author credits and research links
+
+Compare the 11 names and affiliation markers to page 1. Verify the three seals load locally, all four resources are distinct and the benchmark link targets the task distribution. Check the reading order, contrast, keyboard focus, hit areas and wrapping from 320 to 1920 pixels. Inspect the desktop and phone renders, including with reduced motion. Play and pause both player types, seek in the long demo, switch tasks and check the figure and citation. Recheck the public HTML, stylesheet and images after deployment. Fix and repeat any failing check.
+
+The first pass caught a long affiliation overflowing its column on small screens. The revised grid reserves enough space for the full name. Chrome passed the cover checks at 50 widths from 320 to 2560 pixels. The lowest text-to-background contrast among the four resource links was 12.95:1. Keyboard navigation reached the links in order and opened the benchmark. The links and seals also rendered with JavaScript disabled.
+
+The 17-width navigation and layout suite passed, including task switching, figure viewing and citation copy. Verified the six links from the benchmark to example clips at 390 and 1440 pixels. The demo and task controls remained centered through pause, seeking and fullscreen. Phone checks used browser emulation with speaker output disabled.

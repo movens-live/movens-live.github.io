@@ -29,3 +29,9 @@ The local fonts are Newsreader for display and Source Sans 3 for text. When publ
 Measure the play button against the video rectangle. The transport controls occupy a separate row below the picture. The long film and all short clips share the same grid cell arrangement in normal and fullscreen playback. The opening title mark follows the preview audio envelope. It stays still when the preview is paused or the visitor prefers reduced motion.
 
 The public implementation is maintained at https://github.com/yediong/Movens-Live and the inference export at https://huggingface.co/Tinghong-Ye66/Movens-Live. The export was updated after the paper experiments. Dataset availability is tracked separately.
+
+## Cover credits and destinations
+
+Check the author order, affiliation numbers and corresponding author against the first page of the local PDF. Keep the paper, code, model weights and benchmark reachable from the cover without scripting. The benchmark link goes to the Movens-Duplex section. Update the link and release information together if the data are published.
+
+The three seals in `static/images/affiliations/` are bundled locally. The source files come from [Zhejiang University](https://www.zju.edu.cn/514/list.htm), [Peking University](https://vim.pku.edu.cn/xzzq/) and the [University of Chinese Academy of Sciences](https://onestop.ucas.edu.cn/home/info/6b9e95dc-5785-4eee-b25f-1f884698cfc3). The Zhejiang artwork has an off-center white margin. Its positioning in the stylesheet is specific to that file.

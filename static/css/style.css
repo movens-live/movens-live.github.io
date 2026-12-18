@@ -83,7 +83,7 @@ h3 { font-size:24px; line-height:1.22; letter-spacing:-.025em; font-weight:600 }
   background:linear-gradient(90deg,#080e11 0%,rgba(8,14,17,.93) 9%,rgba(8,14,17,.64) 24%,rgba(8,14,17,.08) 45%,rgba(8,14,17,.08) 76%,rgba(8,14,17,.38) 100%);
 }
 .hero::before { z-index:-1; background:linear-gradient(180deg,rgba(8,14,17,.94),rgba(8,14,17,.24) 18%,transparent 44%,rgba(8,14,17,.13) 72%,rgba(8,14,17,.88) 100%) }
-.hero-inner { min-height:clamp(735px,90svh,965px); display:flex; flex-direction:column; justify-content:center; position:relative; padding-block:calc(var(--bar-h) + 64px) 64px }
+.hero-inner { min-height:clamp(735px,90svh,965px); display:flex; flex-direction:column; justify-content:center; position:relative; padding-block:calc(var(--bar-h) + 48px) 48px }
 .intro { width:57% }
 .wordmark {
   display:flex; align-items:center; gap:.16em; width:max-content; margin-left:-.035em; white-space:nowrap;
@@ -98,29 +98,54 @@ h3 { font-size:24px; line-height:1.22; letter-spacing:-.025em; font-weight:600 }
 }
 .paper-title span:first-child { display:block }
 .paper-title span:last-child { white-space:nowrap }
-.actions { gap:30px; margin-top:35px }
-.action { min-height:50px; gap:11px; border-radius:8px; justify-content:center; padding:0 22px; font-size:17px; font-weight:600; background:#ffffff08; border:1px solid #ffffff55; color:white; white-space:nowrap }
-.action svg { width:18px; height:18px; transition:transform .25s }
-.action:hover { background:#ffffff1b; border-color:#ffffffbd }
-.primary { background:var(--mint); border-color:transparent; color:#071813 }
-.primary:hover { background:#b8ffe9; border-color:transparent }
-.primary span { font-size:.88em; font-weight:450; line-height:1.16; font-variant-numeric:tabular-nums; color:#255245; padding-left:11px; border-left:1px solid #09251a40 }
-.more { padding:0; background:none; border:0; font-weight:500 }
-.more:hover { color:var(--mint); background:none }
+.credit { margin-top:clamp(19px,1.8vw,28px) }
+.authors {
+  color:#f8f9f7; font-size:clamp(15px,1.32vw,19px); font-weight:470;
+  line-height:1.6; text-wrap:balance; max-width:35em; margin-inline:-.13em;
+}
+.authors li { display:inline-block; white-space:nowrap; margin-inline:.13em }
+sup { position:relative; top:-.56em; vertical-align:baseline; font-size:.63em; color:var(--mint); margin-left:.12em; font-weight:580 }
+.author-note { margin-top:6px; font-size:14px; line-height:1.4; color:#c1ccce }
+.author-note sup,.affils sup { margin:0 .3em 0 0; font-size:.73em }
+.affils {
+  display:flex; gap:clamp(20px,2.1vw,34px); align-items:center; margin-top:23px;
+  color:#eef3f3; font-size:clamp(14px,1.13vw,16.5px); line-height:1.18; font-weight:500;
+}
+.affils a { display:flex; align-items:center; gap:clamp(10px,.8vw,13px) }
+.affils a:hover { color:var(--mint) }
+.seal {
+  width:clamp(46px,4.2vw,62px); aspect-ratio:1; border-radius:50%; background:white;
+  display:flex; align-items:center; justify-content:center; flex:none; overflow:hidden;
+}
+.seal img { width:91%; flex:none }
+.seal img.zju { width:166%; transform:translate(1.26%,-1.78%) }
+@media (min-width:991px) {
+  .affils a > span:last-child { position:relative; padding-left:.48em }
+  .affils sup { position:absolute; top:-.16em; right:100%; margin-right:-.22em }
+}
+
+.artifacts {
+  display:flex; align-items:center; gap:clamp(8px,.75vw,13px); margin-top:30px;
+  color:#0b1717; font:600 clamp(15px,1.22vw,18px)/1.2 var(--sans);
+}
+.artifacts a {
+  display:inline-flex; justify-content:center; align-items:center; white-space:nowrap;
+  min-height:46px; gap:.53em; padding:0 1.15em; border-radius:99px; background:#f8faf9;
+}
+.artifacts svg { width:1.07em; height:1.07em; stroke-width:2 }
+.artifacts a:first-child { background:var(--mint) }
+.artifacts a:hover,.artifacts a:focus-visible { background:#b5f7e6 }
+.artifacts a:first-child:hover,.artifacts a:first-child:focus-visible { background:#d5fff3 }
+
+.actions { gap:30px; margin-top:27px }
+.action { min-height:44px; gap:12px; font-size:18px; font-weight:600; color:white; white-space:nowrap }
+.primary svg { width:44px; height:44px; padding:12px; border-radius:50%; background:var(--mint); color:var(--ink); transition:background .2s,transform .2s }
+.primary span { font-size:.85em; font-weight:450; line-height:1.16; font-variant-numeric:tabular-nums; color:#c4cecb; padding-left:12px; border-left:1px solid #ffffff52 }
+.primary:hover svg { background:#c8ffef; transform:scale(1.06) }
+.more { color:var(--mint); font-weight:500; gap:9px }
+.more svg { width:18px; height:18px; transition:transform .2s }
+.more:hover { color:#dcfff6 }
 .more:hover svg { transform:translateY(3px) }
-.artifacts { display:flex; align-items:center; gap:27px; margin-top:16px; color:#dbe6e5; font-weight:500; font-size:16px }
-.artifacts a { display:inline-flex; align-items:center; padding-block:6px; gap:9px }
-.artifacts svg { color:var(--mint); width:18px; height:18px }
-.artifacts a:hover { color:var(--mint) }
-.credit { margin-top:clamp(24px,4.7vh,54px); max-width:665px }
-.affils { display:flex; flex-wrap:wrap; align-items:baseline; column-gap:1.08em }
-.authors { color:#f4f6f6; font-weight:450; font-size:clamp(15px,1.23vw,18px); text-wrap:balance; max-width:37em; margin-inline:-.45em }
-.authors li { display:inline-block; margin:2px .41em; white-space:nowrap }
-sup { position:relative; top:-.55em; vertical-align:baseline; font-size:.64em; color:var(--mint); margin-left:.15em; font-weight:550 }
-.affils,.author-note { color:#b8c3c6; font-size:clamp(13px,1.07vw,15.5px); line-height:1.55 }
-.affils { margin-top:17px; row-gap:3px }
-.affils sup,.author-note sup { margin:0 .36em 0 0; font-size:.72em }
-.author-note { margin-top:5px; font-size:13px }
 .sample { position:absolute; bottom:5%; right:0; width:34%; max-width:400px; color:white }
 .sample-text { gap:13px; justify-content:center; min-height:28px; font-size:19px; font-weight:550; text-shadow:0 1px 6px #000b }
 #speaker-name { color:var(--mint); font-weight:600; font-size:16px }
@@ -353,10 +378,12 @@ dialog::backdrop { background:#02080ae6 }
   :root { --edge:4.8vw; --bar-h:68px }
   .hero-inner { min-height:735px }
   .hero-film { width:53% }
-  .intro { width:55% }
+  .intro { width:58% }
   .sample { width:40% }
-  .credit { max-width:100% }
-  .authors li { margin-inline:.32em }
+  .artifacts a { min-height:44px; padding-inline:.82em }
+  .affils { gap:1.5vw; font-size:14px }
+  .seal { width:43px }
+  .author-note { font-size:13px }
   .bar { gap:23px }
   #sections { gap:18px }
   .task-view { grid-template-columns:1.65fr 1fr; gap:3.5% }
@@ -370,6 +397,13 @@ dialog::backdrop { background:#02080ae6 }
   .section { padding-block:75px }
   .film-note,figcaption { font-size:15px }
 }
+@media (max-width:990px) {
+  .affils { display:grid; grid-template-columns:1fr 1fr minmax(9.75em,1fr); max-width:400px; text-align:center; gap:0; font-size:13px }
+  .affils a { flex-direction:column; gap:7px; text-wrap:balance }
+}
+@media (min-width:721px) and (max-width:990px), (max-width:540px) {
+  .artifacts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); max-width:360px; margin-top:23px }
+}
 @media (max-width:920px) {
   body { font-size:16px }
   #menu-toggle { display:block }
@@ -381,9 +415,8 @@ dialog::backdrop { background:#02080ae6 }
   .paper-title { font-size:21px }
   .paper-title span { display:block }
   .actions { gap:23px }
-  .action { padding-inline:15px; gap:8px; font-size:15px }
-  .more { padding:0 }
-  .hero-inner { min-height:705px; padding-block:125px 60px }
+  .action { gap:8px; font-size:16px }
+  .hero-inner { min-height:705px; padding-block:110px 45px }
   .hero-film video { object-position:46% center }
   .sample-text { font-size:15px; gap:8px }
   .sample { width:42% }
@@ -417,7 +450,7 @@ dialog::backdrop { background:#02080ae6 }
   .paper-link { font-size:13px; padding:6px 13px; gap:8px }
   #menu-toggle { width:32px; font-size:20px }
   .section { padding-block:60px }
-  .hero { --film:clamp(335px,100vw,495px) }
+  .hero { --film:clamp(294px,81vw,450px) }
   .hero-film { inset:17px 0 auto 0; width:100%; height:calc(var(--film) - 17px) }
   .hero-film::before { content:""; position:absolute; inset:-1px 0 auto; height:42px; z-index:1; background:linear-gradient(#080e11,transparent) }
   .hero-film video { object-position:47% 16% }
@@ -426,24 +459,20 @@ dialog::backdrop { background:#02080ae6 }
   .hero-inner { min-height:0; padding-block:calc(var(--film) - 3px) 42px }
   .intro { width:100%; text-align:center }
   .wordmark { font-size:min(13.42vw,80px); margin:0 auto }
-  .paper-title { font-size:clamp(18px,5.16vw,25px); line-height:1.3; margin:7px auto 0 }
-  .actions { gap:22px; justify-content:center; margin-top:24px }
-  .action { min-height:45px; padding:0 14px; font-size:15px; gap:6px }
-  .more { padding:0 }
-  .action svg { width:16px; height:16px }
-  .primary span { padding-left:7px; font-size:11px }
+  .paper-title { font-size:clamp(18px,5.16vw,25px); line-height:1.24; margin:5px auto 0 }
+  .actions { gap:24px; justify-content:center; margin-top:18px }
+  .primary span { padding-left:8px; font-size:13px }
   .sample { bottom:auto; top:calc(var(--film) - 77px); left:50%; transform:translateX(-50%); width:min(100%,350px) }
   .sample-text { font-size:14px; text-shadow:0 1px 8px #000 }
   .sample-text #speaker-name { font-size:14px }
   .sound-controls { gap:6px; height:37px }
   .waveform svg { height:27px }
-  .artifacts { justify-content:center; font-size:15px; gap:22px; margin-top:12px }
-  .artifacts a { gap:7px }
-  .credit { margin:20px auto 0; padding-top:21px; border-top:1px solid #ffffff23 }
-  .authors { max-width:415px; margin-inline:auto; font-size:14px }
-  .authors li { margin-inline:clamp(2px,calc(3vw - 7.3px),4px) }
-  .affils { justify-content:center; column-gap:11px; margin-top:12px; font-size:13px; row-gap:0 }
-  .author-note { font-size:11px; margin-top:6px }
+  .credit { margin-top:14px }
+  .authors { max-width:31em; margin-inline:auto; font-size:clamp(14px,3.7vw,16px) }
+  .author-note { font-size:12px; margin-top:4px }
+  .affils { margin:16px auto 0; font-size:clamp(12px,3.2vw,14px) }
+  .seal { width:clamp(43px,12vw,56px) }
+  .artifacts { justify-content:center; margin:18px auto 0 }
   h2 { font-size:clamp(34px,8.8vw,44px) }
   .heading { gap:16px; margin-bottom:26px }
   .section p { font-size:16px }
@@ -501,12 +530,13 @@ dialog::backdrop { background:#02080ae6 }
   .resources span { font-size:13px }
   footer .bar { min-height:77px }
 }
-@media (max-width:390px) {
+@media (max-width:370px) {
   .primary span { display:none }
-  .action:not(.more) { padding:0 13px }
+}
+@media (max-width:390px) {
   #task-tabs button { font-size:14px }
   .chapters button { font-size:14px; gap:6px }
-  .artifacts { font-size:14px; gap:16px }
+  .artifacts a { padding-inline:.45em; gap:.4em }
   .bar { gap:7px }
 }
 @media (prefers-reduced-motion: reduce) {

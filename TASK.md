@@ -19,3 +19,7 @@ Remove the demo download action from the citation footer. Keep the full video in
 ### Public research artifacts
 
 Link the published source and inference weights from the first screen and citation section. Keep the dataset status accurate and preserve the video controls and task navigation.
+
+## Author credits and research links
+
+Put the 11 authors directly under the title, with commas, affiliation numbers and the corresponding author mark. Show the three universities' seals, then four prominent links, followed by Watch demo and Explore tasks. Follow the hierarchy in EMERGE-Harness while keeping the live preview, title mark, typography and dark background. Use the public inference export and the existing benchmark description. Leave the paper, code release, recordings and scientific results intact.

@@ -31,3 +31,11 @@ The desktop and emulated touch runs passed for all 24 recordings. Playback actio
 Verified the public repository and inference export. The dataset and full benchmark assets are separate from these downloads.
 
 Added paired links to code and weights in the hero and citation section. Verified task links for the welcome, interruption and hip-hop examples and checked desktop and phone layouts before publishing.
+
+### Author credits and research links
+
+Confirmed the published page matches the local branch. Compared the current desktop and phone layouts with EMERGE-Harness. Verified all 11 names, three affiliations and the corresponding author against page 1. The public model links to inference weights and the benchmark has an on-page explanation. Next, arrange the credits and resources while keeping the robot preview clear.
+
+Compared three button treatments on the dark preview. The selected design uses a mint paper link and white links to code, inference weights and the benchmark, with playback below. Reviewed the labels, marks and author line breaks on the desktop, tablet and phone renders. Next, test navigation and playback.
+
+The first navigation run identified an overflow in the third affiliation column. Widening that column resolved it. All 50 cover sizes and the existing interaction suites passed. The local paper matches the supplied PDF and the media files are unchanged. The verified build is ready for Pages.

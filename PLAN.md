@@ -25,3 +25,15 @@ Stage 1 completed in Chrome. Stage 2 applied the shared alignment to all 25 vide
 ### Code and model links
 
 Verify both targets and the model release type. Add keyboard-accessible links using the existing typography and icons. Check the responsive layout, playback, citation and published resources.
+
+## Author credits and research links
+
+1. Verify the PDF byline, the public destinations and the existing layout against the reference. Complete after checking the three universities and four resources.
+2. Lay out the byline, local seals, research links and demo actions. Complete once desktop and phone layouts preserve their reading order.
+3. Check the rendered cover, keyboard navigation, media and resource targets. Integrate the verified change and check Pages.
+
+Stage 1 complete. The baseline cover put the demo first and listed the authors last. Stage 2 in progress.
+
+Stage 2 complete. The three university names and seals now follow the byline. The four links share a row on wide screens and use two columns on phones. Stage 3 in progress.
+
+Stage 3 passed local checks after allowing more room for the longest affiliation on narrow screens. All three implementation stages are complete.
