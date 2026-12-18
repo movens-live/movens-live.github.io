@@ -74,12 +74,20 @@
   const previewRange = $('#preview-seek');
   const fill = $('#wave-fill');
   const lines = ['“Walk backwards.”', '“What am I holding in my hand?”', '“You are holding a computer.”'];
-  let lastLine;
+  const emblem = $('.emblem');
+  let lastLine, lastLevel;
   bindPlayback(preview, $('#preview-play'), $('#preview-sound'));
   sync(preview, () => {
     const t = preview.currentTime;
     previewRange.value = t;
     fill.setAttribute('width', t / 14.25 * 600);
+    // Use the same audio envelope as the seek strip, without a separate animation loop.
+    const sample = Math.floor(t / 14.25 * levels.length);
+    const level = preview.paused || calm.matches ? 0 : levels[sample] || 0;
+    if (level !== lastLevel) {
+      emblem.style.transform = level ? 'scaleY(' + (.92 + level * .014) + ')' : '';
+      lastLevel = level;
+    }
     const index = t < 4.9 ? 0 : t < 11.2 ? 1 : 2;
     if (lastLine === index) return;
     lastLine = index;
@@ -129,7 +137,6 @@
     let duration;
     const status = () => {
       cover.hidden = !video.paused;
-      box.classList.toggle('started', video.currentTime > 0 || !video.paused);
     };
     function draw() {
       const t = video.currentTime;
@@ -158,7 +165,10 @@
       } else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
     }
     bindPlayback(video, $('.toggle', box), $('.sound', box));
-    cover.onclick = video.onclick = () => toggle(video);
+    cover.onclick = video.onclick = () => {
+      toggle(video);
+      status();
+    };
     range.oninput = () => {
       const t = +range.value;
       if (!video.readyState) video.preload = 'metadata';

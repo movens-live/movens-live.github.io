@@ -23,3 +23,7 @@ Figure 1 is linked at [the overview](https://movens-live.github.io/#overview). T
 The HTML table in the benchmark is the source for both dot plots in `static/js/distribution.js`. One dot represents one test session. Both columns must sum to 1,024 for this version of Table 9. There is no correspondence between the angular positions in the two plots. Keep each row’s group key paired with the matching video gallery tab. Check task selection on touch and keyboard and verify that the example link opens the right group.
 
 The local fonts are Newsreader for display and Source Sans 3 for text. When publishing, refresh the short SHA-256 query values on changed styles, browser scripts and the paper overview. The gallery uses one shared query value from the initial video source for all its clips and posters. Refresh this value when re-rendering media, keeping the fallback poster, video source and open-clip link together.
+
+## Player geometry
+
+Measure the play button against the video rectangle. The transport controls occupy a separate row below the picture. The long film and all short clips share the same grid cell arrangement in normal and fullscreen playback. The opening title mark follows the preview audio envelope. It stays still when the preview is paused or the visitor prefers reduced motion.

@@ -7,3 +7,11 @@ Scope includes the landing page, interaction examples, paper figures, results, c
 ## Reading the paper through the page
 
 Show the paper's first figure inline with a way to read its fine detail. Redesign the title and section typography, remove numbered overlines and minimize uppercase labels. Make the six task counts legible and directly comparable for both speech and motion. Keep the paper, submitted video, 24 individual recordings and bibliographic information intact. Use local assets and the existing Pages deployment.
+
+## Cover and full demonstration
+
+Center the resume control over the long video and every task clip after a pause. Give the opening title a color accent and an accompanying symbol derived from the site mark. Retain the headline text, short-clip framing and all existing media.
+
+Remove the Table 9 page link from the chart caption. Keep the data, task definitions and links to the recordings.
+
+Remove the demo download action from the citation footer. Keep the full video in the demonstration section.

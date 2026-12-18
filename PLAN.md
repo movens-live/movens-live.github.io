@@ -13,3 +13,11 @@ All three stages passed local validation. The source views and audio were matche
 3. Verify layout, figure controls, motion preferences, clip playback and resource delivery. Integrate and publish after local checks pass.
 
 Stage 1 verified the paper artwork and counts. Stage 2 integrated the new layout and captioned media. Stage 3 passed local verification, including the gallery links. All implementation stages are complete.
+
+## Cover and full demonstration
+
+1. Reproduce the offset in a browser and measure it relative to the video.
+2. Adjust the player and compare title treatments alongside the opening footage.
+3. Verify playback, fullscreen and responsive layout before publishing through Pages.
+
+Stage 1 completed in Chrome. Stage 2 applied the shared alignment to all 25 videos, introduced a wave mark beside the title and removed two links. Stage 3 completed all local playback and layout checks.

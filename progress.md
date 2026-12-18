@@ -15,3 +15,13 @@ Compared variable display faces in actual title layouts. Selected Newsreader and
 Replaced section numbers and uppercase overlines with descriptive headings. Added the inline paper overview and its detail viewer. The two circular dot plots read the task counts from the table. All 24 captions and thumbnails were rendered again without uppercase task labels or source IDs. Media metadata and 24 audio hashes passed. The layout suite passed from 320 through 1920 pixels. Next verify each plot selection, figure focus area and deployment.
 
 Local verification passed. Author names wrap in balanced lines, the mobile figure viewer gives context for each panel and selected tasks link to the matching gallery. Both chart totals, all individual counts, browser controls, playback and the non-script fallback passed. The release is ready for Pages. See VALIDATION.md for scope and limits of these tests.
+
+The figure and typography revision was published. The next change covers the long demonstration pause state and the opening title. Measure the player before changing its layout.
+
+At 1440 pixels the poster was centered. After a pause the button moved 255.74 pixels left and 7 pixels down because a shared style applied the task offset after playback. The revised player places the video and control in the same grid cell. Next test that geometry and pair the title with a mark.
+
+The centered pause layout passed in six viewport sizes, including fullscreen. Removed the extra paper link below the distribution while retaining the chart guidance and gallery action.
+
+The expanded scope includes the same pause behavior for every gallery clip and removal of the footer download action. The new mint accent and inline waveform sit beside the title. Reviewed desktop and phone renders and reduced the short-clip overlay opacity to preserve the movement underneath it. Continue with playback, title and link checks.
+
+The desktop and emulated touch runs passed for all 24 recordings. Playback actions update the cover immediately, including while the browser is dispatching media events. The chart, footer and hero passed the layout and interaction checks in VALIDATION.md. Ready for Pages integration.

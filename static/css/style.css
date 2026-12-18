@@ -86,10 +86,12 @@ h3 { font-size:24px; line-height:1.22; letter-spacing:-.025em; font-weight:600 }
 .hero-inner { min-height:clamp(735px,90svh,965px); display:flex; flex-direction:column; justify-content:center; position:relative; padding-block:calc(var(--bar-h) + 64px) 64px }
 .intro { width:57% }
 .wordmark {
-  display:block; width:max-content; max-width:100%; margin-left:-.035em;
-  font:445 clamp(85px,8.45vw,127px)/1 var(--display);
+  display:flex; align-items:center; gap:.16em; width:max-content; margin-left:-.035em; white-space:nowrap;
+  font:445 min(7.38vw,108px)/1 var(--display);
   font-variation-settings:"opsz" 48; letter-spacing:-.039em; color:#faf9f3;
 }
+.wordmark .live { color:#9bebd7 }
+.emblem { width:.94em; height:.81em; margin-top:-.15em; transition:transform .18s ease-out }
 .paper-title {
   display:block; font:400 clamp(21px,2.04vw,30.5px)/1.32 var(--sans);
   margin-top:14px; color:#e0e7e7; letter-spacing:-.012em; text-wrap:balance;
@@ -130,15 +132,18 @@ sup { position:relative; top:-.55em; vertical-align:baseline; font-size:.64em; c
 
 /* Complete film and task player */
 .demo-grid { display:grid; grid-template-columns:minmax(0,2.8fr) minmax(265px,1fr); gap:clamp(24px,3vw,48px) }
-.player { position:relative; background:#080c10; border-radius:11px; overflow:hidden; align-self:start; color:white; isolation:isolate }
-.player video { aspect-ratio:16/9; object-fit:contain; cursor:pointer }
-.player:fullscreen { display:flex; flex-direction:column; justify-content:center; border-radius:0 }
-.player:fullscreen video { height:calc(100% - 48px); object-fit:contain }
-.cover { position:absolute; display:grid; place-items:center; width:70px; height:70px; bottom:calc(50% - 11px); left:50%; transform:translateX(-50%); border-radius:50%; background:#0b1417c9; border:1px solid #ffffff82; backdrop-filter:blur(10px); color:white }
+/* Share the video cell with the play button. The transport bar has its own row. */
+.player { position:relative; display:grid; grid-template-columns:minmax(0,1fr); background:#080c10; border-radius:11px; overflow:hidden; align-self:start; color:white; isolation:isolate }
+.player video { grid-area:1 / 1; min-height:0; aspect-ratio:16/9; object-fit:contain; cursor:pointer }
+.player:fullscreen { grid-template-rows:minmax(0,1fr) auto; border-radius:0 }
+.player:fullscreen video { height:100% }
+.cover { grid-area:1 / 1; place-self:center; display:grid; place-items:center; width:70px; height:70px; border-radius:50%; background:#0b1417c9; border:1px solid #ffffff82; backdrop-filter:blur(10px); color:white }
 .cover svg { width:32px; height:32px }
 .cover:hover { color:#091014; background:var(--mint); border-color:var(--mint) }
-#tasks .cover,.started .cover { bottom:calc(50% - 11px); left:21%; width:56px; height:56px }
-.controls { display:flex; align-items:center; gap:9px; background:#121a1d; padding-inline:8px; height:48px; color:white }
+#tasks .cover { width:56px; height:56px; backdrop-filter:none }
+#tasks .cover:not(:hover) { background:#06141a6b; border-color:#ffffffab }
+#tasks .cover svg { width:26px; height:26px; filter:drop-shadow(0 1px 2px #00141666) }
+.controls { grid-area:2 / 1; display:flex; align-items:center; gap:9px; background:#121a1d; padding-inline:8px; height:48px; color:white }
 .controls time,.chapters time,.thumb time { font:500 12px var(--mono); letter-spacing:-.025em }
 .controls .duration { color:#ccd5d7 }
 .rail { flex:1; min-width:0; display:grid; align-items:center; height:100%; position:relative; --progress:0% }
@@ -266,7 +271,7 @@ figure a:has(img) { cursor:zoom-in }
 .interactive tbody th button { display:flex; align-items:center; gap:11px; width:100% }
 .interactive tbody th button::before { content:""; width:.62em; height:.62em; background:var(--task-color); border-radius:50%; flex:none }
 .interactive tbody button[aria-pressed=true]::before { outline:1px solid var(--task-color); outline-offset:3px }
-.distribution figcaption a { flex:none }
+.distribution figcaption { justify-content:center; text-align:center }
 .distribution .example-link { display:inline-flex; align-items:center; gap:4px; white-space:nowrap }
 .example-link svg { transform:rotate(180deg) }
 .interactive tbody tr,.dial { -webkit-tap-highlight-color:transparent }
@@ -278,7 +283,6 @@ figure a:has(img) { cursor:zoom-in }
   .interactive .comparison { grid-template-columns:1fr 1fr; gap:28px 5%; margin-block:26px }
   .interactive .comparison table { grid-column:1/-1; grid-row:2; max-width:580px; justify-self:center; font-size:18px }
   .dial { max-width:292px }
-  .distribution figcaption { flex-wrap:wrap; gap:10px }
 }
 @media (max-width:540px) {
   .distribution { padding:18px 0 }
@@ -370,7 +374,6 @@ dialog::backdrop { background:#02080ae6 }
   #sections { display:none; position:absolute; top:100%; left:0; right:0; background:#090e10fc; padding:10px var(--edge) 28px }
   #sections a { display:block; padding:14px 0; border-top:1px solid #ffffff1a; font-size:17px }
   .open #sections { display:block }
-  .wordmark { font-size:8.55vw }
   .paper-title { font-size:21px }
   .paper-title span { display:block }
   .actions { gap:23px }
@@ -418,7 +421,7 @@ dialog::backdrop { background:#02080ae6 }
   .hero::before { display:none }
   .hero-inner { min-height:0; padding-block:calc(var(--film) - 3px) 42px }
   .intro { width:100%; text-align:center }
-  .wordmark { font-size:clamp(46px,15vw,87px); margin:0 auto }
+  .wordmark { font-size:min(13.42vw,80px); margin:0 auto }
   .paper-title { font-size:clamp(18px,5.16vw,25px); line-height:1.3; margin:7px auto 0 }
   .actions { gap:22px; justify-content:center; margin-top:24px }
   .action { min-height:45px; padding:0 14px; font-size:15px; gap:6px }
@@ -447,8 +450,8 @@ dialog::backdrop { background:#02080ae6 }
   .controls time { font-size:11px }
   .controls .duration { margin-left:4px }
   .controls .elapsed { margin-right:4px }
-  .cover,#tasks .cover,.started .cover { width:48px; height:48px; bottom:calc(50% - 2px) }
-  .cover svg { width:22px; height:22px }
+  .cover,#tasks .cover { width:48px; height:48px }
+  .cover svg,#tasks .cover svg { width:22px; height:22px }
   .film-note,figcaption { flex-wrap:wrap; gap:8px; margin-top:14px }
   .compare { margin-top:23px }
   .chapters { display:grid; grid-template-columns:1fr 1fr; grid-template-rows:auto; gap:0 7px; height:auto }
