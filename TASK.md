@@ -15,3 +15,7 @@ Center the resume control over the long video and every task clip after a pause.
 Remove the Table 9 page link from the chart caption. Keep the data, task definitions and links to the recordings.
 
 Remove the demo download action from the citation footer. Keep the full video in the demonstration section.
+
+### Public research artifacts
+
+Link the published source and inference weights from the first screen and citation section. Keep the dataset status accurate and preserve the video controls and task navigation.

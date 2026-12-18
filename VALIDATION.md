@@ -32,3 +32,9 @@ Check the control center on the poster, after playback and seek, in fullscreen a
 - Chrome reproduced an offset of 255.74 pixels left and 7 pixels down in the full demo at 1440 pixels. After the change the maximum deviation was less than 0.01 CSS pixels on both axes. Checked the poster, initial pause, chapter jump, seek, fullscreen and exit at six widths from 320 to 1920 pixels.
 - Played all 24 task recordings at desktop and emulated phone sizes. Tested pause, resume and the final cue in each recording. The largest measured center error was 0.0078125 CSS pixels. Verified fullscreen on both players. Browser audio output was disabled.
 - Checked layout at 17 widths. Verified title alignment, waveform movement and its static reduced-motion state, the paper and task links, and removal of the Table 9 and footer download links. All media files and the paper are unchanged.
+
+### Research resources
+
+Verify source and weight destinations from the header and citation section. Check mobile widths, keyboard navigation, old release text and media behavior on the published page.
+
+Local verification passed at 17 widths from 320 to 1920 pixels. The two artifact destinations appeared in both locations. The three README links selected the correct clip and the media controls, task switching, figure viewer and citation copy checks passed.

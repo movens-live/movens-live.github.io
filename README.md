@@ -15,7 +15,9 @@ Movens-Live studies how a humanoid can keep listening while speaking and moving.
 | Hesitation | Follow the speaker’s final intent. |
 | Third-party speech | Keep following the intended speaker. |
 
-The Movens-Duplex benchmark includes 260,197 audiovisual sessions and 1,024 human-verified test sessions. This repository contains the static research page and demonstration media. Training code, model weights and dataset releases are separate.
+The Movens-Duplex benchmark includes 260,197 audiovisual sessions and 1,024 human-verified test sessions. This repository contains the static research page and demonstration media. See the [source code](https://github.com/yediong/Movens-Live) and [inference weights](https://huggingface.co/Tinghong-Ye66/Movens-Live). The dataset and full benchmark are separate releases.
+
+Links such as [this interruption](https://movens-live.github.io/?task=interruption&clip=06#tasks) select a task and a clip using the keys and IDs in `static/js/tasks.js`. Unknown values fall back to an available example.
 
 ## Local preview
 

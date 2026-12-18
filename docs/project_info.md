@@ -27,3 +27,5 @@ The local fonts are Newsreader for display and Source Sans 3 for text. When publ
 ## Player geometry
 
 Measure the play button against the video rectangle. The transport controls occupy a separate row below the picture. The long film and all short clips share the same grid cell arrangement in normal and fullscreen playback. The opening title mark follows the preview audio envelope. It stays still when the preview is paused or the visitor prefers reduced motion.
+
+The public implementation is maintained at https://github.com/yediong/Movens-Live and the inference export at https://huggingface.co/Tinghong-Ye66/Movens-Live. The export was updated after the paper experiments. Dataset availability is tracked separately.

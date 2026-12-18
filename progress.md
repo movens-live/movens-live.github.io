@@ -25,3 +25,9 @@ The centered pause layout passed in six viewport sizes, including fullscreen. Re
 The expanded scope includes the same pause behavior for every gallery clip and removal of the footer download action. The new mint accent and inline waveform sit beside the title. Reviewed desktop and phone renders and reduced the short-clip overlay opacity to preserve the movement underneath it. Continue with playback, title and link checks.
 
 The desktop and emulated touch runs passed for all 24 recordings. Playback actions update the cover immediately, including while the browser is dispatching media events. The chart, footer and hero passed the layout and interaction checks in VALIDATION.md. Ready for Pages integration.
+
+### Research resources
+
+Verified the public repository and inference export. The dataset and full benchmark assets are separate from these downloads.
+
+Added paired links to code and weights in the hero and citation section. Verified task links for the welcome, interruption and hip-hop examples and checked desktop and phone layouts before publishing.

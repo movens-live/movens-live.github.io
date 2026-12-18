@@ -21,3 +21,7 @@ Stage 1 verified the paper artwork and counts. Stage 2 integrated the new layout
 3. Verify playback, fullscreen and responsive layout before publishing through Pages.
 
 Stage 1 completed in Chrome. Stage 2 applied the shared alignment to all 25 videos, introduced a wave mark beside the title and removed two links. Stage 3 completed all local playback and layout checks.
+
+### Code and model links
+
+Verify both targets and the model release type. Add keyboard-accessible links using the existing typography and icons. Check the responsive layout, playback, citation and published resources.

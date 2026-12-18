@@ -21,15 +21,17 @@
 
   <meta name="theme-color" content="#090e10">
   <link rel="icon" href="static/images/favicon.svg?v=7e15321459" type="image/svg+xml">
-  <link rel="stylesheet" href="static/css/style.css?v=2ef4ae24f7">
+  <link rel="stylesheet" href="static/css/style.css?v=e0df3d239c">
   <script src="static/js/tasks.js?v=544c8c5e3e" defer></script>
   <script src="static/js/distribution.js?v=a1d172550a" defer></script>
-  <script src="static/js/main.js?v=78d554ea87" defer></script>
+  <script src="static/js/main.js?v=6b48703be2" defer></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
   <symbol id="wave" viewBox="0 0 48 34"><path d="M2 22h6L16 4l8 26 8-26 8 18h6" stroke-width="4.2"/></symbol>
   <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="source" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></symbol>
+  <symbol id="weights" viewBox="0 0 24 24"><path d="m12 1.8 9.1 5.1v10.2L12 22.2l-9.1-5.1V6.9L12 1.8Zm0 10.3v10m-9-15 9 5 9-5m-4.4 2.4-9-5.1"/></symbol>
   <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
   <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.6a1 1 0 0 1 1.5-.87l13 7.4a1 1 0 0 1 0 1.74l-13 7.4A1 1 0 0 1 6 19.4Z"/></symbol>
   <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.8"/></symbol>
@@ -83,6 +85,10 @@
         <div class="actions">
           <a class="action primary" id="watch" href="#video"><svg aria-hidden="true"><use href="#play"/></svg>Watch demo <span>06:58</span></a>
           <a class="action more" href="#tasks">Explore tasks <svg aria-hidden="true"><use href="#down"/></svg></a>
+        </div>
+        <div class="artifacts">
+          <a href="https://github.com/yediong/Movens-Live" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#source"/></svg>Code on GitHub</a>
+          <a href="https://huggingface.co/Tinghong-Ye66/Movens-Live" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#weights"/></svg>Model weights</a>
         </div>
         <div class="credit">
           <ul class="authors" aria-label="Authors">
@@ -331,7 +337,9 @@
 }</code></pre>
       <div class="resources">
         <a href="static/movens-live.pdf" target="_blank" rel="noopener">Read paper <svg aria-hidden="true"><use href="#external"/></svg></a>
-        <span>Code, weights and Movens-Duplex data coming soon</span>
+        <a href="https://github.com/yediong/Movens-Live" target="_blank" rel="noopener">Code <svg aria-hidden="true"><use href="#external"/></svg></a>
+        <a href="https://huggingface.co/Tinghong-Ye66/Movens-Live" target="_blank" rel="noopener">Weights <svg aria-hidden="true"><use href="#external"/></svg></a>
+        <span>Movens-Duplex data have not yet been released.</span>
       </div>
     </div>
   </section>

@@ -320,7 +320,11 @@
   tabs.forEach(tab => tab.onclick = () => {
     if (tab.getAttribute('aria-pressed') !== 'true') selectTask(tab);
   });
-  selectTask($('#task-tabs [aria-pressed=true]'));
+  const params = new URLSearchParams(location.search);
+  const entry = tabs.find(tab => tab.dataset.task === params.get('task'));
+  const initialTab = entry || $('#task-tabs [aria-pressed=true]');
+  const initialClip = interactionTasks[initialTab.dataset.task].clips.findIndex(clip => clip.id === params.get('clip'));
+  selectTask(initialTab, Math.max(0, initialClip));
   $('.example-link').onclick = event => {
     const tab = tabs.find(button => button.dataset.task === event.currentTarget.dataset.group);
     if (tab && tab.getAttribute('aria-pressed') !== 'true') {

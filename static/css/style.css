@@ -108,7 +108,11 @@ h3 { font-size:24px; line-height:1.22; letter-spacing:-.025em; font-weight:600 }
 .more { padding:0; background:none; border:0; font-weight:500 }
 .more:hover { color:var(--mint); background:none }
 .more:hover svg { transform:translateY(3px) }
-.credit { margin-top:clamp(40px,6vh,70px); max-width:665px }
+.artifacts { display:flex; align-items:center; gap:27px; margin-top:16px; color:#dbe6e5; font-weight:500; font-size:16px }
+.artifacts a { display:inline-flex; align-items:center; padding-block:6px; gap:9px }
+.artifacts svg { color:var(--mint); width:18px; height:18px }
+.artifacts a:hover { color:var(--mint) }
+.credit { margin-top:clamp(24px,4.7vh,54px); max-width:665px }
 .affils { display:flex; flex-wrap:wrap; align-items:baseline; column-gap:1.08em }
 .authors { color:#f4f6f6; font-weight:450; font-size:clamp(15px,1.23vw,18px); text-wrap:balance; max-width:37em; margin-inline:-.45em }
 .authors li { display:inline-block; margin:2px .41em; white-space:nowrap }
@@ -433,7 +437,9 @@ dialog::backdrop { background:#02080ae6 }
   .sample-text #speaker-name { font-size:14px }
   .sound-controls { gap:6px; height:37px }
   .waveform svg { height:27px }
-  .credit { margin:29px auto 0; padding-top:21px; border-top:1px solid #ffffff23 }
+  .artifacts { justify-content:center; font-size:15px; gap:22px; margin-top:12px }
+  .artifacts a { gap:7px }
+  .credit { margin:20px auto 0; padding-top:21px; border-top:1px solid #ffffff23 }
   .authors { max-width:415px; margin-inline:auto; font-size:14px }
   .authors li { margin-inline:clamp(2px,calc(3vw - 7.3px),4px) }
   .affils { justify-content:center; column-gap:11px; margin-top:12px; font-size:13px; row-gap:0 }
@@ -500,6 +506,7 @@ dialog::backdrop { background:#02080ae6 }
   .action:not(.more) { padding:0 13px }
   #task-tabs button { font-size:14px }
   .chapters button { font-size:14px; gap:6px }
+  .artifacts { font-size:14px; gap:16px }
   .bar { gap:7px }
 }
 @media (prefers-reduced-motion: reduce) {
