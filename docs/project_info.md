@@ -32,6 +32,6 @@ The public implementation is maintained at https://github.com/yediong/Movens-Liv
 
 ## Cover credits and destinations
 
-Check the author order, affiliation numbers and corresponding author against the first page of the local PDF. Keep the paper, code, model weights and benchmark reachable from the cover without scripting. The benchmark link goes to the Movens-Duplex section. Update the link and release information together if the data are published.
+Check the author order and affiliation numbers against the first page of the local PDF. The project page names Siliang Tang as the corresponding author. The linked PDF predates this change. Keep the paper, code, model weights and benchmark reachable from the cover without scripting. The benchmark link goes to the Movens-Duplex section. Update the link and release information together if the data are published.
 
 The three seals in `static/images/affiliations/` are bundled locally. The source files come from [Zhejiang University](https://www.zju.edu.cn/514/list.htm), [Peking University](https://vim.pku.edu.cn/xzzq/) and the [University of Chinese Academy of Sciences](https://onestop.ucas.edu.cn/home/info/6b9e95dc-5785-4eee-b25f-1f884698cfc3). The Zhejiang artwork has an off-center white margin. Its positioning in the stylesheet is specific to that file.
