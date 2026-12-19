@@ -86,3 +86,9 @@ Chrome passed 56 widths from 320 to 2560 pixels, including the two-row layout. K
 Compare the original cover with the revised one. Inspect motion at each edit, including the loop, and match duration, poster, sound and seek range. Use browser checks across phone, tablet, laptop and wide screens to catch clipped subjects, text overflow and hidden controls. Check pausing, seeking, keyboard access, reduced motion, the full film and a task. Correct and retest any failing cases before release. Confirm the public asset versions.
 
 Chrome passed 56 widths from 320 to 2560 px. At 390, 768 and 1440 px, the browser requested one video, displayed all five cues and passed seeking, mute, loop and scroll checks. Reduced motion, keyboard access, the full film and the six task groups passed. A continuous run crossed the loop boundary with zero dropped frames on the test machine. Both encodes contain 1,380 frames and the same audio. No frozen or black frames were detected.
+
+## Full-duplex opening
+
+Verify the laptop question and reply appear first, then compare speech and motion times against the uncut recordings. Check muted playback, cue boundaries, both frame sizes, picture and sound around the loop, the desktop logo offset, narrow screens, keyboard controls, seeking, reduced motion and the gallery. Recheck failures before publishing and compare the live files to the tested versions.
+
+Checked 56 widths from 320 to 2560 px. Compared the previous layout with the revised layout at 13 widths. Only the desktop seals and their labels moved horizontally, by 6 px. The narrow layout reserves another 20 px for the second caption. Checked the order and timing of the cues, fixed caption columns, audio controls, seeking, scroll, reduced motion, the full film and all six task groups. Both exports passed frame count, duration, audio alignment, privacy and loop checks. The desktop and mobile videos each contain 1,200 frames.

@@ -69,24 +69,38 @@
   }
 
   // The bars follow the audio of the three preview excerpts.
-  const levels = [3,4,11,11,10,13,9,10,5,2,2,8,14,9,7,5,4,4,4,4,3,4,5,3,3,3,2,2,2,4,5,5,4,3,3,3,2,3,2,2,2,2,2,3,4,9,5,5,4,6,4,8,7,8,6,5,5,6,4,10,8,5,13,11,14,12,12,9,6,4,4,5,5,10,10,9,8,7,5,3,2,2,2,2,2,2,2,2,2,2,2,2,4,4,9,7,5,8,7,10,9,10,11,11,8,6,7,5,10,7,4,8,13,11,7,5,8,6,10,13,10,10,9,4,3,7,5,5,4,2,2,2,3,8,6,7,10,13,12,12,12,9,10,8,7,5,4,4,3,3];
+  const levels = [3,4,4,9,7,6,6,8,8,10,9,9,9,12,10,6,6,7,5,10,8,5,7,7,13,11,8,5,5,9,6,10,13,10,8,11,6,4,4,7,5,5,4,2,2,2,2,3,8,6,6,9,13,13,11,13,12,10,9,10,8,7,5,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,11,9,13,5,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,11,13,12,10,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2];
   const previewRange = $('#preview-seek');
   const fill = $('#wave-fill');
+  const question = '“What am I holding in my hand?”';
+  const jump = '“Jump right.”';
+  const feedback = '“Indeed.”';
   const lines = [
-    [0, 'User', '“Brushing dust off.”'],
-    [6.75, 'User', '“What color are my clothes?”'],
-    [11.05, 'Robot', '“Black.”'],
-    [13.75, 'User', '“What am I holding in my hand?”'],
-    [20.55, 'Robot', '“You are holding a computer.”']
+    [0, question, 'Walks backward while listening'],
+    [6.4, question, '“You are holding a computer.”'],
+    [8.75, '', 'Mimics peeling vegetables'],
+    [10.5, jump, 'Mimics peeling vegetables'],
+    [11.55, jump, 'Switches from peeling to a jump'],
+    [14.25, '', 'Raises both arms'],
+    [15.6, feedback, 'Raises both arms'],
+    [16.4, feedback, 'Continues the same gesture']
   ];
   const duration = Number(previewRange.max);
-  const breaks = lines.filter(([start, speaker]) => start && speaker === 'User')
+  const breaks = lines.filter(([, speech]) => !speech)
     .map(([start]) => Math.round(start / duration * levels.length));
   $('#signal').setAttribute('d', levels.map((n, i) => {
     if (breaks.some(at => i === at || i === at - 1)) return '';
     return 'M' + (i * 4 + 2) + ' ' + (18 - n) + 'v' + (n * 2);
   }).join(''));
-  const caption = $('.sample-text');
+  const request = $('.sample-text .request');
+  const line = $('#line');
+  const action = $('#action-line');
+  function updateCue(element, text) {
+    if (element.textContent === text) return;
+    element.textContent = text;
+    if (text && !calm.matches && !preview.paused && !preview.seeking)
+      element.animate?.([{opacity: .15}, {opacity: 1}], {duration: 155, easing: 'ease-out'});
+  }
   const emblem = $('.emblem');
   let lastLine, lastLevel;
   bindPlayback(preview, $('#preview-play'), $('#preview-sound'));
@@ -106,12 +120,11 @@
     while (index + 1 < lines.length && t >= lines[index + 1][0]) index++;
     if (lastLine === index) return;
     lastLine = index;
-    const [, speaker, line] = lines[index];
-    $('#line').textContent = line;
-    $('#speaker-name').textContent = speaker;
-    $('.sample').classList.toggle('reply', speaker === 'Robot');
-    if (!calm.matches && !preview.paused && !preview.seeking)
-      caption.animate?.([{opacity: .2}, {opacity: 1}], {duration: 180, easing: 'ease-out'});
+    const [, speech, response] = lines[index];
+    request.classList.toggle('silent', !speech);
+    request.classList.toggle('past', lines[index - 1]?.[1] === speech);
+    updateCue(line, speech);
+    updateCue(action, response);
   });
   previewRange.oninput = () => {
     if (preview.readyState === 0) preview.preload = 'metadata';

@@ -106,3 +106,17 @@ The first three-shot edit passed the timing and format checks. Stage 3 tests com
 Stage 3 complete. Desktop credits take up about 39% of the viewport at 1440 px. At 920 px and below the film sits above the credits. Stage 4 checks the responsive media sources, playback, captions, layout and delivery.
 
 Stage 4 passed locally. On publication, compare the public HTML and five updated assets against the tested copies and replay the cover on desktop and mobile.
+
+## Full-duplex opening
+
+1. Check the baseline, camera views, audio and task intervals. Select excerpts with visible overlap.
+2. Edit the loop and match each cue to the picture and sound. Confirm both encodes and the poster.
+3. Adjust the affiliation row and playback display. Test screen sizes and playback independently before publishing.
+
+Stage 1 in progress. Check whether a new instruction and a brief acknowledgment lead to different movements in the footage.
+
+Stage 1 complete. Use the laptop exchange from the wide camera, the rightward jump in Interruption and the arm gesture in Backchannel. Stage 2 keeps each interaction uncut and matches each close shot to its gallery audio.
+
+Stage 2 passed. The wide shot and two front views form a 20-second loop. Stage 3 pairs the spoken cue with the G1 action on screen, then checks playback and positioning.
+
+Stage 3 complete. The revised layout, timing, loop, keyboard controls and gallery passed locally. Verify the deployed HTML, assets and playback on GitHub Pages.

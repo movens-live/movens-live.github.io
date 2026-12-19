@@ -47,3 +47,7 @@ Place the project URL alone in the space above Figure 1. Remove the resource sen
 ## Interaction preview
 
 Show the person and the G1 together in the opening film. Give the film more room by narrowing the credits area, and choose steady, varied interactions with fluid transitions and a clean loop. Keep the byline, resources, full film, short tasks and paper intact. Use original recordings at their original speed. Keep the still frame useful for readers who disable animation.
+
+## Full-duplex opening
+
+Open with the laptop exchange. Show what changes when someone speaks during a movement. Keep the timing of the original gestures and voices, mark prerecorded replies and make the overlap clear with sound off. Move the desktop affiliation row a few pixels to the left without shifting the title or resource links. Keep the paper, gallery and complete film intact.

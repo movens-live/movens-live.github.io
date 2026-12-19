@@ -12,7 +12,9 @@ The page introduces humanoid full-duplex interaction through recorded Unitree G1
 
 The `tracks` array for a clip in `static/js/tasks.js` holds intervals in seconds for the user, motion and optional third-party speech. The highlighted `cues` use the same local clock. Times describe the edited demonstration and should not be used to measure inference latency. Recheck audio and markers when modifying a recording.
 
-The opening film combines three excerpts of the recorded G1 session in a 23-second loop. The original replies are prerecorded. Keep the speaker at the left edge of the frame, obscure the laptop screen and check the join at the end as well as the two scene changes. On screens up to 920 px wide the film sits above the title.
+The 20-second preview opens with the laptop question during backward walking. The second shot uses Interruption 06 from 6.20 to 12.20 seconds on the gallery clock. The last shot uses Backchannel 04 from 2.80 to 8.80 seconds. The half-second dissolves fall between interactions. Keep the original timing of speech relative to action and keep the laptop screen obscured. Robot speech and motion in this preview are prerecorded.
+
+The caption rows in `static/js/main.js` pair the user's words with the G1 movement or spoken reply. An empty speech field starts a new shot with the user row hidden until the speaker comes in. Check each transition with audio muted. At 920 px and below the film sits above the title. The desktop affiliation row has a 6 px left offset and narrow screens keep their centered layout.
 
 Both H.264 exports run at 60 fps with the same AAC audio. The browser selects `static/videos/preview-mobile.mp4` up to 720 px and `static/videos/preview.mp4` on wider screens. With reduced motion enabled, the poster stays visible until playback starts manually. After an edit, update the poster, captions and audio envelope in `static/js/main.js`, the seek range in `index.html` and the version strings on all changed assets. The complete film has its own seek line, chapter markers and controls.
 

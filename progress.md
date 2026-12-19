@@ -91,3 +91,15 @@ Encoded a 23-second loop at 60 fps. Matched the three gestures and questions to 
 The cover now keeps the left side of the frame visible. The first width sweep exposed an early button wrap around 1200 px. Adjusted spacing and verified 56 widths in Chrome. The mobile encode runs at the same frame rate and lasts the same length as the larger file.
 
 Fixed playback after restarting a paused preview with the audio control. Scrolling away and back now resumes the film after playback has restarted and keeps an intentional pause. Retested the cover at three viewport sizes, watched the full loop and checked media timing and layout before publishing.
+
+## Full-duplex opening
+
+Started from the three-excerpt cover. Its captions replace one speaker with another and leave motion implicit. Compare the longer shot with individual tasks before choosing cuts. The recorded laptop reply must stay identified as prerecorded.
+
+Measured the old desktop and mobile layout. The previous laptop answer followed the question while the G1 moved. The two close shots show a replacement command and an acknowledgment during movement. Matching motion in the raw camera and gallery video gave offsets of 35 and 40 frames at 30 fps for Interruption 06 and Backchannel 04. The task speech tracks align to the gallery clock.
+
+Both 60 fps exports passed duration, audio, metadata, black-frame, freeze and loop checks. The laptop question, answer, jump command and acknowledgment align with the source audio. The two front views retain the gallery speech and camera timing, without cuts inside the movements.
+
+The two caption rows initially shifted sideways as the line length changed. Fixed their width and verified both left edges during playback and seeking on three devices in Chrome emulation. A 13-width comparison confirmed a 6 px left shift for every seal and matching label on desktop. Narrow layouts retained their horizontal alignment. Adjusted the laptop mask around a fast reflection and rechecked the final encodes.
+
+The final desktop and mobile files are 4.92 MB and 2.39 MB. The full film, task gallery and paper are unchanged. The G1 actions and voice reply illustrate the interactions using recorded material. No live inference is implied.
