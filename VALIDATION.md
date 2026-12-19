@@ -70,3 +70,7 @@ Chrome passed 56 viewport widths from 320 to 2560 pixels. Both PDFs matched thei
 Check icon alignment and legibility at page width. Verify three external targets, five visible names and no new disabled or placeholder URLs. Compare both 30-page exports against their own previous versions, including destinations and the first figure. Hold publication if any text or existing links shift.
 
 At 144 dpi, the only changed pixels were on the first page in the new resource row. Both 30-page PDFs retained their text and previous annotations. The three new link rectangles cover their icons and labels. Each destination returned HTTP 200. The public PDF retains its 269 named destinations.
+
+## Paper link typography
+
+The single centered URL is clickable across the full address. Both 30-page editions passed text comparisons. The 144 dpi comparison found changes only at the link on page 1 and the end of the abstract on page 2. All other annotations and named destinations were preserved. Compare the downloaded PDF to the verified copy after deployment.

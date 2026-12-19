@@ -73,3 +73,11 @@ The destinations are confirmed. The first page has space for a single row.
 A graphite label row with five vector marks fits the existing gap. The final comparison covers PDF links, text and rendered page positions.
 
 All three stages are complete for the release. The page comparison and target checks passed.
+
+## Paper link typography
+
+1. Compare published paper headers and select the single project URL.
+2. Set the link below the affiliations and remove the old sentence from the abstract.
+3. Verify both PDFs and their destinations against the previous editions.
+
+All local checks passed. The public release keeps the project website unchanged.

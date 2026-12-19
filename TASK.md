@@ -39,3 +39,7 @@ Mark Tinghong Ye and Wendong Bu as joint first authors in the project byline and
 ## Paper resource links
 
 Place Website, Code, Model, Dataset and Benchmark between the affiliations and Figure 1. Use distinctive icons and preserve the current article layout, website and byline. Only the first three destinations are available.
+
+## Paper link typography
+
+Place the project URL alone in the space above Figure 1. Remove the resource sentence and duplicate link from the abstract. Preserve the research text, figures, author credits, appendix and the resource row on the website.

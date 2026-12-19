@@ -67,3 +67,7 @@ Checked the three live resources and kept Dataset and Benchmark unlinked. The ho
 Typeset the five labels and placed the three external links over both their icons and their text. The website keeps the original paper body. The next step is to check every page against the previous export.
 
 The paper builds with five vector marks. The paired PDF comparisons passed and all three published resources responded. The remaining two labels are ready for their URLs.
+
+## Paper link typography
+
+The linked paper now follows the single centered address used in OpenVLA, with the red monospace styling of Movens-Zero. The former icon sheet and the resource sentence at the end of the abstract are gone. Both versions preserve the introduction, figure positions and appendix. All 60 pages passed the comparison.
