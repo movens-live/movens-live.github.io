@@ -35,3 +35,7 @@ List Qizhou Wang of Unitree Robotics and Yunfei Li of Ant Group between Tao Ma a
 ## Equal contribution
 
 Mark Tinghong Ye and Wendong Bu as joint first authors in the project byline and linked paper. Keep all 13 names, affiliations, author order, Siliang Tang’s corresponding author mark and the citation spelling unchanged.
+
+## Paper resource links
+
+Place Website, Code, Model, Dataset and Benchmark between the affiliations and Figure 1. Use distinctive icons and preserve the current article layout, website and byline. Only the first three destinations are available.

@@ -61,3 +61,15 @@ The PDF comparison, citation review and browser tests passed. The page is ready 
 3. Verify the responsive byline, the linked PDF and the published credits.
 
 The credit review, PDF comparison and local layout checks passed. The release keeps both paper layouts and the original citation strings.
+
+## Paper resource links
+
+1. Check the publication links, brand assets and the available space above Figure 1.
+2. Typeset the row and compare it at full page and reading size.
+3. Check both documents and publish the verified web PDF.
+
+The destinations are confirmed. The first page has space for a single row.
+
+A graphite label row with five vector marks fits the existing gap. The final comparison covers PDF links, text and rendered page positions.
+
+All three stages are complete for the release. The page comparison and target checks passed.

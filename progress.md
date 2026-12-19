@@ -59,3 +59,11 @@ Added the Unitree Robotics and Ant Group marks. Chrome verified 13 names and fiv
 The previous byline had 13 authors and a single corresponding author note. The website and Overleaf PDFs have different text flows, so each needs a separate comparison.
 
 Added the two asterisks and an equal contribution note to the page and paper. Verified the byline, 5 institutions, 13 names, keyboard navigation and the two-column PDF. The citation names and resource links remain unchanged.
+
+## Paper resource links
+
+Checked the three live resources and kept Dataset and Benchmark unlinked. The homepage and paper both supply artwork for the row. Next compare typeset options.
+
+Typeset the five labels and placed the three external links over both their icons and their text. The website keeps the original paper body. The next step is to check every page against the previous export.
+
+The paper builds with five vector marks. The paired PDF comparisons passed and all three published resources responded. The remaining two labels are ready for their URLs.

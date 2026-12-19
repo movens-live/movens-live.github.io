@@ -64,3 +64,9 @@ The pixel comparisons passed. Chrome showed no overlaps from 320 to 2560 pixels 
 Check that only Tinghong Ye and Wendong Bu have asterisks, that Siliang Tang keeps the dagger and that the notes fit on phones. Compare all 30 pages of the linked paper to the previous version outside the updated author line and footnote. Check that the citation names stay free of markers.
 
 Chrome passed 56 viewport widths from 320 to 2560 pixels. Both PDFs matched their originals at 144 dpi outside the first author line and the footnote. The public paper retained all 627 links and 269 named destinations.
+
+## Paper resource links
+
+Check icon alignment and legibility at page width. Verify three external targets, five visible names and no new disabled or placeholder URLs. Compare both 30-page exports against their own previous versions, including destinations and the first figure. Hold publication if any text or existing links shift.
+
+At 144 dpi, the only changed pixels were on the first page in the new resource row. Both 30-page PDFs retained their text and previous annotations. The three new link rectangles cover their icons and labels. Each destination returned HTTP 200. The public PDF retains its 269 named destinations.
