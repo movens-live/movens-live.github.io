@@ -31,3 +31,7 @@ Show distinct Dataset and Benchmark entries with no destinations. Both should be
 ## Paper credits
 
 List Qizhou Wang of Unitree Robotics and Yunfei Li of Ant Group between Tao Ma and Juncheng Li. Add both companies to Tinghong Ye’s affiliations. Preserve the existing institutions, the corresponding author and the paper body. Match the credits in the linked paper and citation.
+
+## Equal contribution
+
+Mark Tinghong Ye and Wendong Bu as joint first authors in the project byline and linked paper. Keep all 13 names, affiliations, author order, Siliang Tang’s corresponding author mark and the citation spelling unchanged.

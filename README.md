@@ -41,6 +41,8 @@ For seeking directly into large videos before the full file has loaded, use a st
 
 ## Citation
 
+Tinghong Ye and Wendong Bu contributed equally to this work. Siliang Tang is the corresponding author.
+
 ```bibtex
 @misc{ye2026movenslive,
   title  = {Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion},

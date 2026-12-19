@@ -53,3 +53,11 @@ The third stage passed local checks. The resource links, empty buttons and navig
 Compare the paper versions, update the byline and five institution marks, then check the citation and the responsive layout before publishing.
 
 The PDF comparison, citation review and browser tests passed. The page is ready for publication.
+
+## Equal contribution
+
+1. Confirm the existing credits and compare the two published paper layouts.
+2. Apply the two asterisks and their shared note while preserving the rest of each PDF.
+3. Verify the responsive byline, the linked PDF and the published credits.
+
+The credit review, PDF comparison and local layout checks passed. The release keeps both paper layouts and the original citation strings.

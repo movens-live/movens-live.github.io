@@ -58,3 +58,9 @@ Chrome checked the resource layout at 56 widths from 320 to 2560 pixels. Both di
 Compare every page outside the author block with the previous PDF. Check the order of all 13 authors, their superscripts and the five institution links. Inspect phone and desktop layouts, then verify the deployed assets.
 
 The pixel comparisons passed. Chrome showed no overlaps from 320 to 2560 pixels and preserved the two unlinked data badges.
+
+## Equal contribution
+
+Check that only Tinghong Ye and Wendong Bu have asterisks, that Siliang Tang keeps the dagger and that the notes fit on phones. Compare all 30 pages of the linked paper to the previous version outside the updated author line and footnote. Check that the citation names stay free of markers.
+
+Chrome passed 56 viewport widths from 320 to 2560 pixels. Both PDFs matched their originals at 144 dpi outside the first author line and the footnote. The public paper retained all 627 links and 269 named destinations.

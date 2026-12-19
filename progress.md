@@ -53,3 +53,9 @@ All local checks passed. Dataset and Benchmark remain inactive until their indiv
 Confirmed both spellings against the cited papers. Compared the revised PDFs with their respective originals. All 30 pages of each matched outside the first-page byline.
 
 Added the Unitree Robotics and Ant Group marks. Chrome verified 13 names and five institutions at 56 widths. Keyboard controls, all six task links, video alignment and citation checks passed.
+
+## Equal contribution
+
+The previous byline had 13 authors and a single corresponding author note. The website and Overleaf PDFs have different text flows, so each needs a separate comparison.
+
+Added the two asterisks and an equal contribution note to the page and paper. Verified the byline, 5 institutions, 13 names, keyboard navigation and the two-column PDF. The citation names and resource links remain unchanged.
