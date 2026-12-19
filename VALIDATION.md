@@ -80,3 +80,9 @@ The single centered URL is clickable across the full address. Both 30-page editi
 Check the HTML and BibTeX against the name order on the first page. Match each seal, link and label to its affiliation number. Check for overlapping names and clipped text on desktop and mobile. Compare all pages outside the byline, affiliations and corresponding author note. Resolve discrepancies before deploying.
 
 Chrome passed 56 widths from 320 to 2560 pixels, including the two-row layout. Keyboard navigation, the demo and the six task categories remain accessible. The 30-page PDFs each match the previous edition at 144 dpi outside the first-page author block, affiliations and footnote. The document links and named destinations are unchanged.
+
+## Interaction preview
+
+Compare the original cover with the revised one. Inspect motion at each edit, including the loop, and match duration, poster, sound and seek range. Use browser checks across phone, tablet, laptop and wide screens to catch clipped subjects, text overflow and hidden controls. Check pausing, seeking, keyboard access, reduced motion, the full film and a task. Correct and retest any failing cases before release. Confirm the public asset versions.
+
+Chrome passed 56 widths from 320 to 2560 px. At 390, 768 and 1440 px, the browser requested one video, displayed all five cues and passed seeking, mute, loop and scroll checks. Reduced motion, keyboard access, the full film and the six task groups passed. A continuous run crossed the loop boundary with zero dropped frames on the test machine. Both encodes contain 1,380 frames and the same audio. No frozen or black frames were detected.

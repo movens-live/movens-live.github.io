@@ -79,3 +79,15 @@ Checked the HTML, citation and linked PDF. The long university name moves to the
 Updated all 11 author entries, moved the long university name to the end and checked the 3 + 2 mobile layout. The first browser pass covered 56 viewport widths.
 
 Verified the updated byline against both 30-page papers and the citation entries. The corresponding author envelope is visible at mobile and desktop sizes. The resource links and previous paper pagination have been retained.
+
+## Interaction preview
+
+Started from 8869332 in a separate worktree. The existing 960 by 864 preview runs for 14.25 seconds. Inspect the wide originals before changing the crop.
+
+The baseline was reproduced at six widths. The public index matched the local file. Reviewed the long session and contact sheets from the 47 single-task videos. The full film uses the same camera audio 8.6 seconds later. Keep recorded replies identified, obscure screen details and remove metadata.
+
+Encoded a 23-second loop at 60 fps. Matched the three gestures and questions to the demonstration. Camera correction uses background motion, with short dissolves at both scene changes and the loop boundary. No changes to the full demonstration or individual task videos.
+
+The cover now keeps the left side of the frame visible. The first width sweep exposed an early button wrap around 1200 px. Adjusted spacing and verified 56 widths in Chrome. The mobile encode runs at the same frame rate and lasts the same length as the larger file.
+
+Fixed playback after restarting a paused preview with the audio control. Scrolling away and back now resumes the film after playback has restarted and keeps an intentional pause. Retested the cover at three viewport sizes, watched the full loop and checked media timing and layout before publishing.

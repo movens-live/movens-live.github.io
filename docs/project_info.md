@@ -12,7 +12,9 @@ The page introduces humanoid full-duplex interaction through recorded Unitree G1
 
 The `tracks` array for a clip in `static/js/tasks.js` holds intervals in seconds for the user, motion and optional third-party speech. The highlighted `cues` use the same local clock. Times describe the edited demonstration and should not be used to measure inference latency. Recheck audio and markers when modifying a recording.
 
-The short preview is a 14.25 s excerpt with an audio envelope in `static/js/main.js`. The complete film is unchanged. Its seek line, chapter markers and controls are drawn by the page. The first load requests the preview only and respects reduced motion.
+The opening film combines three excerpts of the recorded G1 session in a 23-second loop. The original replies are prerecorded. Keep the speaker at the left edge of the frame, obscure the laptop screen and check the join at the end as well as the two scene changes. On screens up to 920 px wide the film sits above the title.
+
+Both H.264 exports run at 60 fps with the same AAC audio. The browser selects `static/videos/preview-mobile.mp4` up to 720 px and `static/videos/preview.mp4` on wider screens. With reduced motion enabled, the poster stays visible until playback starts manually. After an edit, update the poster, captions and audio envelope in `static/js/main.js`, the seek range in `index.html` and the version strings on all changed assets. The complete film has its own seek line, chapter markers and controls.
 
 The paper link points to `static/movens-live.pdf`. Update the page and README citation together when an archival identifier is available.
 

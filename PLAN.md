@@ -89,3 +89,20 @@ All local checks passed. The public release keeps the project website unchanged.
 3. Verify both paper editions, check desktop and mobile views and compare the deployed page.
 
 All three stages are complete. The matching author lists, citation entries, institutional marks and paper layouts passed the local checks.
+
+## Interaction preview
+
+1. Check the current crop in a browser and locate wide recordings with visible cues and responses.
+2. Edit, encode and inspect a continuous preview with matched sound, poster and timeline.
+3. Adjust the cover for desktop and mobile until the text and both subjects fit.
+4. Verify layout, playback and resource links. Check the deployed files against the tested version.
+
+Stage 1 in progress. Select shots by viewing the interactions in context.
+
+Stage 1 complete. The original export excluded the speaker. Work from the long external camera take, the only wide two-person view, and use the published film for cue timing. Stage 2 covers the edit and media checks.
+
+The first three-shot edit passed the timing and format checks. Stage 3 tests composition, captions and the updated controls in the browser. Revisit the edit if any screen or camera motion distracts from the interaction.
+
+Stage 3 complete. Desktop credits take up about 39% of the viewport at 1440 px. At 920 px and below the film sits above the credits. Stage 4 checks the responsive media sources, playback, captions, layout and delivery.
+
+Stage 4 passed locally. On publication, compare the public HTML and five updated assets against the tested copies and replay the cover on desktop and mobile.

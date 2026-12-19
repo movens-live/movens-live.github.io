@@ -21,10 +21,10 @@
 
   <meta name="theme-color" content="#090e10">
   <link rel="icon" href="static/images/favicon.svg?v=7e15321459" type="image/svg+xml">
-  <link rel="stylesheet" href="static/css/style.css?v=61cf4c5947">
+  <link rel="stylesheet" href="static/css/style.css?v=c1fb61cb54">
   <script src="static/js/tasks.js?v=544c8c5e3e" defer></script>
   <script src="static/js/distribution.js?v=a1d172550a" defer></script>
-  <script src="static/js/main.js?v=6b48703be2" defer></script>
+  <script src="static/js/main.js?v=76784a182d" defer></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -61,8 +61,9 @@
 <main>
   <section class="hero dark" aria-labelledby="title">
     <div class="hero-film">
-      <video id="hero-video" poster="static/images/preview.jpg" preload="none" playsinline muted loop aria-label="A Unitree G1 walks backward as a person asks a question. A spoken answer plays while the robot keeps moving.">
-        <source src="static/videos/preview.mp4" type="video/mp4">
+      <video id="hero-video" poster="static/images/preview.jpg?v=11a79ea2f2" preload="none" playsinline muted loop aria-label="A Unitree G1 switches from stretching to brushing off dust, then answers questions while dancing and stepping back. Replies are prerecorded.">
+        <source media="(max-width: 720px)" src="static/videos/preview-mobile.mp4?v=d3e7045641" type="video/mp4">
+        <source src="static/videos/preview.mp4?v=4015423ae5" type="video/mp4">
       </video>
     </div>
     <div class="wrap hero-inner">
@@ -145,7 +146,7 @@
         </div>
       </div>
       <div class="sample" aria-label="Short preview">
-        <div class="sample-text"><span id="speaker-name">User</span><span id="line">“Walk backwards.”</span></div>
+        <div class="sample-text"><span id="speaker-name">User</span><span id="line">“Brushing dust off.”</span></div>
         <div class="sound-controls">
           <button id="preview-play" type="button" aria-label="Play preview"><svg><use href="#play"/></svg></button>
           <div class="waveform">
@@ -154,7 +155,7 @@
               <path id="signal" stroke="currentColor" stroke-width="2.2"/>
               <use href="#signal" clip-path="url(#clip)" class="played"/>
             </svg>
-            <input type="range" id="preview-seek" min="0" max="14.25" step=".05" value="0" aria-label="Seek preview">
+            <input type="range" id="preview-seek" min="0" max="23" step=".05" value="0" aria-label="Seek preview">
           </div>
           <button id="preview-sound" type="button" aria-label="Unmute preview"><svg><use href="#muted"/></svg></button>
         </div>
@@ -187,7 +188,7 @@
       </div>
     </div>
     <div class="film-note">
-      <span>Unitree G1 · Recorded demonstrations with subtitles. The opening preview uses prerecorded replies.</span>
+      <span>Recorded demonstrations on the Unitree G1. The opening preview uses prerecorded replies.</span>
       <a data-figure href="static/images/real_session.webp">Session timeline <svg aria-hidden="true"><use href="#expand"/></svg></a>
     </div>
     <details class="compare">

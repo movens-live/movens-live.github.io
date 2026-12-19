@@ -68,32 +68,50 @@
     state();
   }
 
-  // The waveform is the RMS envelope of the 14.25-second preview.
-  const levels = [2,2,2,2,2,5,7,4,5,8,5,6,5,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,2,3,2,2,2,2,2,3,3,3,3,5,4,9,7,7,6,5,7,6,6,9,7,7,7,7,9,12,9,7,6,5,5,5,4,9,7,7,6,4,8,6,9,13,8,6,6,5,4,7,5,5,10,13,13,8,9,9,9,7,5,4,5,6,5,5,4,5,4,3,3,3,3,3,3,4,7,7,4,5,7,9,14,16,15,11,13,12,8,10,9,9,6,7,6,6,5,4,4,4,5,4,6,6,4,3,3,1,1];
-  $('#signal').setAttribute('d', levels.map((n, i) => 'M' + (i * 4 + 2) + ' ' + (18 - n) + 'v' + (n * 2)).join(''));
+  // The bars follow the audio of the three preview excerpts.
+  const levels = [3,4,11,11,10,13,9,10,5,2,2,8,14,9,7,5,4,4,4,4,3,4,5,3,3,3,2,2,2,4,5,5,4,3,3,3,2,3,2,2,2,2,2,3,4,9,5,5,4,6,4,8,7,8,6,5,5,6,4,10,8,5,13,11,14,12,12,9,6,4,4,5,5,10,10,9,8,7,5,3,2,2,2,2,2,2,2,2,2,2,2,2,4,4,9,7,5,8,7,10,9,10,11,11,8,6,7,5,10,7,4,8,13,11,7,5,8,6,10,13,10,10,9,4,3,7,5,5,4,2,2,2,3,8,6,7,10,13,12,12,12,9,10,8,7,5,4,4,3,3];
   const previewRange = $('#preview-seek');
   const fill = $('#wave-fill');
-  const lines = ['“Walk backwards.”', '“What am I holding in my hand?”', '“You are holding a computer.”'];
+  const lines = [
+    [0, 'User', '“Brushing dust off.”'],
+    [6.75, 'User', '“What color are my clothes?”'],
+    [11.05, 'Robot', '“Black.”'],
+    [13.75, 'User', '“What am I holding in my hand?”'],
+    [20.55, 'Robot', '“You are holding a computer.”']
+  ];
+  const duration = Number(previewRange.max);
+  const breaks = lines.filter(([start, speaker]) => start && speaker === 'User')
+    .map(([start]) => Math.round(start / duration * levels.length));
+  $('#signal').setAttribute('d', levels.map((n, i) => {
+    if (breaks.some(at => i === at || i === at - 1)) return '';
+    return 'M' + (i * 4 + 2) + ' ' + (18 - n) + 'v' + (n * 2);
+  }).join(''));
+  const caption = $('.sample-text');
   const emblem = $('.emblem');
   let lastLine, lastLevel;
   bindPlayback(preview, $('#preview-play'), $('#preview-sound'));
   sync(preview, () => {
     const t = preview.currentTime;
     previewRange.value = t;
-    fill.setAttribute('width', t / 14.25 * 600);
+    const progress = t / duration;
+    fill.setAttribute('width', progress * 600);
     // Use the same audio envelope as the seek strip, without a separate animation loop.
-    const sample = Math.floor(t / 14.25 * levels.length);
+    const sample = Math.floor(progress * levels.length);
     const level = preview.paused || calm.matches ? 0 : levels[sample] || 0;
     if (level !== lastLevel) {
       emblem.style.transform = level ? 'scaleY(' + (.92 + level * .014) + ')' : '';
       lastLevel = level;
     }
-    const index = t < 4.9 ? 0 : t < 11.2 ? 1 : 2;
+    let index = 0;
+    while (index + 1 < lines.length && t >= lines[index + 1][0]) index++;
     if (lastLine === index) return;
     lastLine = index;
-    $('#line').textContent = lines[index];
-    $('#speaker-name').textContent = index === 2 ? 'Robot' : 'User';
-    $('.sample').classList.toggle('reply', index === 2);
+    const [, speaker, line] = lines[index];
+    $('#line').textContent = line;
+    $('#speaker-name').textContent = speaker;
+    $('.sample').classList.toggle('reply', speaker === 'Robot');
+    if (!calm.matches && !preview.paused && !preview.seeking)
+      caption.animate?.([{opacity: .2}, {opacity: 1}], {duration: 180, easing: 'ease-out'});
   });
   previewRange.oninput = () => {
     if (preview.readyState === 0) preview.preload = 'metadata';
@@ -101,6 +119,7 @@
   };
   let manualPause = false;
   $('#preview-play').addEventListener('click', () => { manualPause = preview.paused; });
+  preview.addEventListener('play', () => { manualPause = false; });
   function autoPreview() {
     if (document.hidden || manualPause || calm.matches || navigator.connection?.saveData) return;
     if (videos.every(v => v.paused) && preview.muted && $('.hero-film').getBoundingClientRect().bottom > 0)

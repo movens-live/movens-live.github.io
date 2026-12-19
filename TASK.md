@@ -43,3 +43,7 @@ Place Website, Code, Model, Dataset and Benchmark between the affiliations and F
 ## Paper link typography
 
 Place the project URL alone in the space above Figure 1. Remove the resource sentence and duplicate link from the abstract. Preserve the research text, figures, author credits, appendix and the resource row on the website.
+
+## Interaction preview
+
+Show the person and the G1 together in the opening film. Give the film more room by narrowing the credits area, and choose steady, varied interactions with fluid transitions and a clean loop. Keep the byline, resources, full film, short tasks and paper intact. Use original recordings at their original speed. Keep the still frame useful for readers who disable animation.
