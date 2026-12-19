@@ -55,13 +55,13 @@ Chrome checked the resource layout at 56 widths from 320 to 2560 pixels. Both di
 
 ## Paper credits
 
-Compare every page outside the author block with the previous PDF. Check the order of all 13 authors, their superscripts and the five institution links. Inspect phone and desktop layouts, then verify the deployed assets.
+Compare every page outside the author block with the previous PDF. Check the order of all 11 authors, their superscripts and the five institution links. Inspect phone and desktop layouts, then verify the deployed assets.
 
 The pixel comparisons passed. Chrome showed no overlaps from 320 to 2560 pixels and preserved the two unlinked data badges.
 
 ## Equal contribution
 
-Check that only Tinghong Ye and Wendong Bu have asterisks, that Siliang Tang keeps the dagger and that the notes fit on phones. Compare all 30 pages of the linked paper to the previous version outside the updated author line and footnote. Check that the citation names stay free of markers.
+Check that only Tinghong Ye and Wendong Bu have asterisks, that Juncheng Li has the only envelope and that the notes fit on phones. Compare all 30 pages of the linked paper to the previous version outside the updated author line and footnote. Check that the citation names stay free of markers.
 
 Chrome passed 56 viewport widths from 320 to 2560 pixels. Both PDFs matched their originals at 144 dpi outside the first author line and the footnote. The public paper retained all 627 links and 269 named destinations.
 
@@ -74,3 +74,9 @@ At 144 dpi, the only changed pixels were on the first page in the new resource r
 ## Paper link typography
 
 The single centered URL is clickable across the full address. Both 30-page editions passed text comparisons. The 144 dpi comparison found changes only at the link on page 1 and the end of the abstract on page 2. All other annotations and named destinations were preserved. Compare the downloaded PDF to the verified copy after deployment.
+
+## Author and affiliation update
+
+Check the HTML and BibTeX against the name order on the first page. Match each seal, link and label to its affiliation number. Check for overlapping names and clipped text on desktop and mobile. Compare all pages outside the byline, affiliations and corresponding author note. Resolve discrepancies before deploying.
+
+Chrome passed 56 widths from 320 to 2560 pixels, including the two-row layout. Keyboard navigation, the demo and the six task categories remain accessible. The 30-page PDFs each match the previous edition at 144 dpi outside the first-page author block, affiliations and footnote. The document links and named destinations are unchanged.

@@ -81,3 +81,11 @@ All three stages are complete for the release. The page comparison and target ch
 3. Verify both PDFs and their destinations against the previous editions.
 
 All local checks passed. The public release keeps the project website unchanged.
+
+## Author and affiliation update
+
+1. Confirm the 11 names and five affiliation numbers against the current source.
+2. Update the byline, institution grid and citation. Retain the paper layout.
+3. Verify both paper editions, check desktop and mobile views and compare the deployed page.
+
+All three stages are complete. The matching author lists, citation entries, institutional marks and paper layouts passed the local checks.

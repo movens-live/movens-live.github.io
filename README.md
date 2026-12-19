@@ -41,12 +41,12 @@ For seeking directly into large videos before the full file has loaded, use a st
 
 ## Citation
 
-Tinghong Ye and Wendong Bu contributed equally to this work. Siliang Tang is the corresponding author.
+Tinghong Ye and Wendong Bu contributed equally to this work. Juncheng Li is the corresponding author.
 
 ```bibtex
 @misc{ye2026movenslive,
   title  = {Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion},
-  author = {Ye, Tinghong and Bu, Wendong and Pang, Xinglei and Li, Zekai and Long, Yujin and Liu, Zhiyuan and Ma, Tao and Wang, Qizhou and Li, Yunfei and Li, Juncheng and Xiao, Jun and Zhuang, Yueting and Tang, Siliang},
+  author = {Ye, Tinghong and Bu, Wendong and Pang, Xinglei and Li, Zekai and Long, Yujin and Liu, Zhiyuan and Ma, Tao and Li, Juncheng and Xiao, Jun and Zhuang, Yueting and Tang, Siliang},
   year   = {2026},
   url    = {https://movens-live.github.io/}
 }

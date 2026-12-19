@@ -30,11 +30,11 @@ Show distinct Dataset and Benchmark entries with no destinations. Both should be
 
 ## Paper credits
 
-List Qizhou Wang of Unitree Robotics and Yunfei Li of Ant Group between Tao Ma and Juncheng Li. Add both companies to Tinghong Ye’s affiliations. Preserve the existing institutions, the corresponding author and the paper body. Match the credits in the linked paper and citation.
+Use the 11-author byline in the existing order. List Unitree Robotics and Ant Group as affiliations 2 and 3, followed by Peking University and University of Chinese Academy of Sciences as 4 and 5. Mark Juncheng Li as corresponding author with an envelope. Keep the linked paper and citation in sync without changing the research text or title.
 
 ## Equal contribution
 
-Mark Tinghong Ye and Wendong Bu as joint first authors in the project byline and linked paper. Keep all 13 names, affiliations, author order, Siliang Tang’s corresponding author mark and the citation spelling unchanged.
+Mark Tinghong Ye and Wendong Bu as joint first authors in the project byline and linked paper. Keep the equal-contribution marks separate from affiliation numbers with a comma. Omit superscripts in citations.
 
 ## Paper resource links
 

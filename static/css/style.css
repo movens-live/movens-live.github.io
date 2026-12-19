@@ -107,8 +107,9 @@ h3 { font-size:24px; line-height:1.22; letter-spacing:-.025em; font-weight:600 }
 sup { position:relative; top:-.56em; vertical-align:baseline; font-size:.63em; color:var(--mint); margin-left:.12em; font-weight:580 }
 .author-note { margin-top:6px; font-size:14px; line-height:1.4; color:#c1ccce }
 .author-note sup,.affils sup { margin:0 .3em 0 0; font-size:.73em }
+.envelope { font-size:1.55em; line-height:0; vertical-align:-.06em }
 .affils {
-  display:grid; grid-template-columns:1fr 1fr minmax(10.5em,1fr) 1fr 1fr;
+  display:grid; grid-template-columns:repeat(4,1fr) minmax(10.5em,1fr);
   max-width:42em; margin-top:21px; text-align:center;
   color:#eef3f3; font-size:clamp(13px,1.05vw,15.5px); line-height:1.2; font-weight:500;
 }
@@ -398,9 +399,7 @@ dialog::backdrop { background:#02080ae6 }
 @media (min-width:721px) and (max-width:990px), (max-width:540px) {
   .affils { display:flex; flex-wrap:wrap; max-width:410px; justify-content:center; row-gap:14px }
   .affils li { flex:1 0 24% }
-  .affils li:nth-child(3) { flex-basis:10.5em }
-  .affils li:nth-child(n+4) { flex:0 0 43% }
-  .affils li:nth-child(n+4) a { flex-direction:row; justify-content:center; text-align:left; gap:9px }
+  .affils li:nth-child(n+4) { flex:0 0 50% }
 }
 @media (min-width:721px) and (max-width:1150px), (max-width:640px) {
   .artifacts { flex-wrap:wrap; max-width:410px; margin-top:23px }

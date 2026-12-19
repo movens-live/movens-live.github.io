@@ -46,7 +46,7 @@ Verified the corresponding author update on Pages. The resource button and secti
 
 Replaced the old resource shortcut with separate Dataset and Benchmark controls. Neither has a destination. Checked the initial render at desktop and phone widths. The next check covers pointer and keyboard behavior.
 
-All local checks passed. Dataset and Benchmark remain inactive until their individual destinations are supplied. The corresponding author remains Siliang Tang and the section link in the top bar still reaches Movens-Duplex.
+All local checks passed. Dataset and Benchmark remain inactive until their individual destinations are supplied. The section link in the top bar still reaches Movens-Duplex.
 
 ## Paper credits
 
@@ -71,3 +71,11 @@ The paper builds with five vector marks. The paired PDF comparisons passed and a
 ## Paper link typography
 
 The linked paper now follows the single centered address used in OpenVLA, with the red monospace styling of Movens-Zero. The former icon sheet and the resource sentence at the end of the abstract are gone. Both versions preserve the introduction, figure positions and appendix. All 60 pages passed the comparison.
+
+## Author and affiliation update
+
+Checked the HTML, citation and linked PDF. The long university name moves to the last column, so both the desktop grid and the two-row layout need a width check.
+
+Updated all 11 author entries, moved the long university name to the end and checked the 3 + 2 mobile layout. The first browser pass covered 56 viewport widths.
+
+Verified the updated byline against both 30-page papers and the citation entries. The corresponding author envelope is visible at mobile and desktop sizes. The resource links and previous paper pagination have been retained.
