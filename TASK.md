@@ -51,3 +51,7 @@ Show the person and the G1 together in the opening film. Give the film more room
 ## Full-duplex opening
 
 Open with the laptop exchange. Show what changes when someone speaks during a movement. Keep the timing of the original gestures and voices, mark prerecorded replies and make the overlap clear with sound off. Move the desktop affiliation row a few pixels to the left without shifting the title or resource links. Keep the paper, gallery and complete film intact.
+
+## Dataset links
+
+Connect the Dataset and Benchmark links in both resource rows to the public Movens-Duplex and Movens-Duplex-Bench repositories. Keep the benchmark navigation link local, preserve the layout, and leave the videos and paper unchanged. Check the release against the paper before publishing the links.

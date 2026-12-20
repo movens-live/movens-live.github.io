@@ -103,3 +103,9 @@ Both 60 fps exports passed duration, audio, metadata, black-frame, freeze and lo
 The two caption rows initially shifted sideways as the line length changed. Fixed their width and verified both left edges during playback and seeking on three devices in Chrome emulation. A 13-width comparison confirmed a 6 px left shift for every seal and matching label on desktop. Narrow layouts retained their horizontal alignment. Adjusted the laptop mask around a fast reflection and rechecked the final encodes.
 
 The final desktop and mobile files are 4.92 MB and 2.39 MB. The full film, task gallery and paper are unchanged. The G1 actions and voice reply illustrate the interactions using recorded material. No live inference is implied.
+
+## Dataset links
+
+Started at bb1e19b. Both resource rows had disabled anchors for Dataset and Benchmark. Retrieved both public dataset cards and file lists without authentication. Check the paper and actual records before connecting the resources.
+
+The two public data releases now have separate links in the header and footer. The benchmark introduction shows the current public split sizes. The paper and all videos remain unchanged. The local page passed mobile and desktop browser checks.

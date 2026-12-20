@@ -120,3 +120,11 @@ Stage 1 complete. Use the laptop exchange from the wide camera, the rightward ju
 Stage 2 passed. The wide shot and two front views form a 20-second loop. Stage 3 pairs the spoken cue with the G1 action on screen, then checks playback and positioning.
 
 Stage 3 complete. The revised layout, timing, loop, keyboard controls and gallery passed locally. Verify the deployed HTML, assets and playback on GitHub Pages.
+
+## Dataset links
+
+1. Confirm the two public repository identities and compare the published split statistics with the paper.
+2. Connect both resource rows and check the destinations, keyboard access and layout.
+3. Verify site and code documentation links against the release and publish the verified changes.
+
+Stages 1 and 2 passed. Both releases were checked anonymously and both resource rows passed the browser checks. Stage 3 covers the documentation and the live page.

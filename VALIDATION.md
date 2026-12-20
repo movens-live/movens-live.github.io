@@ -92,3 +92,9 @@ Chrome passed 56 widths from 320 to 2560 px. At 390, 768 and 1440 px, the browse
 Verify the laptop question and reply appear first, then compare speech and motion times against the uncut recordings. Check muted playback, cue boundaries, both frame sizes, picture and sound around the loop, the desktop logo offset, narrow screens, keyboard controls, seeking, reduced motion and the gallery. Recheck failures before publishing and compare the live files to the tested versions.
 
 Checked 56 widths from 320 to 2560 px. Compared the previous layout with the revised layout at 13 widths. Only the desktop seals and their labels moved horizontally, by 6 px. The narrow layout reserves another 20 px for the second caption. Checked the order and timing of the cues, fixed caption columns, audio controls, seeking, scroll, reduced motion, the full film and all six task groups. Both exports passed frame count, duration, audio alignment, privacy and loop checks. The desktop and mobile videos each contain 1,200 frames.
+
+## Dataset links
+
+Check HTTP status and repository identity for both datasets without credentials. Inspect the header and footer with and without JavaScript. Test the keyboard tab order, section navigation and mobile wrapping. Correct and rerun any failed comparisons and verify the published HTML.
+
+Chrome passed at 56 widths from 320 to 2,560 px. The five resource links are keyboard accessible. Both rows link to the correct datasets in a new tab and work without JavaScript. Minimum contrast was 12.95 to 1. Section navigation, demo playback and gallery navigation passed. The Hub viewer lists 258,045 training sessions, 512 validation sessions and 1,024 benchmark sessions.
