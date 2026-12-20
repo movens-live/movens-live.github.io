@@ -127,4 +127,4 @@ Stage 3 complete. The revised layout, timing, loop, keyboard controls and galler
 2. Connect both resource rows and check the destinations, keyboard access and layout.
 3. Verify site and code documentation links against the release and publish the verified changes.
 
-Stages 1 and 2 passed. Both releases were checked anonymously and both resource rows passed the browser checks. Stage 3 covers the documentation and the live page.
+All three stages are complete. The project page, code documentation and Hub cards agree on the public split sizes and resource links.

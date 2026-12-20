@@ -106,6 +106,4 @@ The final desktop and mobile files are 4.92 MB and 2.39 MB. The full film, task 
 
 ## Dataset links
 
-Started at bb1e19b. Both resource rows had disabled anchors for Dataset and Benchmark. Retrieved both public dataset cards and file lists without authentication. Check the paper and actual records before connecting the resources.
-
-The two public data releases now have separate links in the header and footer. The benchmark introduction shows the current public split sizes. The paper and all videos remain unchanged. The local page passed mobile and desktop browser checks.
+The header and footer link to the dataset and benchmark on Hugging Face. The published page matched the local HTML at six viewport widths. Keyboard navigation, video playback and resource links passed the browser checks. Both language guides use the same destinations. The split sizes on the page match the Hub viewer.
