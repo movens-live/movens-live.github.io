@@ -18,7 +18,7 @@ The caption rows in `static/js/main.js` pair the user's words with the G1 moveme
 
 Both H.264 exports run at 60 fps with the same AAC audio. The browser selects `static/videos/preview-mobile.mp4` up to 720 px and `static/videos/preview.mp4` on wider screens. With reduced motion enabled, the poster stays visible until playback starts manually. After an edit, update the poster, captions and audio envelope in `static/js/main.js`, the seek range in `index.html` and the version strings on all changed assets. The complete film has its own seek line, chapter markers and controls.
 
-The paper link points to `static/movens-live.pdf`. Update the page and README citation together when an archival identifier is available.
+All paper links use [arXiv:2612.33213](https://arxiv.org/abs/2612.33213). Keep the BibTeX in `index.html` and `README.md` in sync with the code repository. Retain the local PDF for existing bookmarks.
 
 ## Paper overview and benchmark
 

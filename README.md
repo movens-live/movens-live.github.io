@@ -2,7 +2,7 @@
 
 **Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion**
 
-[Project page](https://movens-live.github.io/) · [Paper](static/movens-live.pdf) · [Full demonstration](static/videos/movens-live_demo.mp4)
+[Project page](https://movens-live.github.io/) | [Paper](https://arxiv.org/abs/2612.33213) | [Full demonstration](static/videos/movens-live_demo.mp4)
 
 Movens-Live studies how a humanoid can keep listening while speaking and moving. The [task explorer](https://movens-live.github.io/#tasks) contains 24 individual Unitree G1 recordings with synchronized cues and motion timelines.
 
@@ -45,9 +45,12 @@ Tinghong Ye and Wendong Bu contributed equally to this work. Juncheng Li is the 
 
 ```bibtex
 @misc{ye2026movenslive,
-  title  = {Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion},
-  author = {Ye, Tinghong and Bu, Wendong and Pang, Xinglei and Li, Zekai and Long, Yujin and Liu, Zhiyuan and Ma, Tao and Li, Juncheng and Xiao, Jun and Zhuang, Yueting and Tang, Siliang},
-  year   = {2026},
-  url    = {https://movens-live.github.io/}
+  title         = {Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion},
+  author        = {Ye, Tinghong and Bu, Wendong and Pang, Xinglei and Li, Zekai and Long, Yujin and Liu, Zhiyuan and Ma, Tao and Li, Juncheng and Xiao, Jun and Zhuang, Yueting and Tang, Siliang},
+  year          = {2026},
+  eprint        = {2612.33213},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.33213}
 }
 ```
