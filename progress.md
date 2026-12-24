@@ -107,3 +107,7 @@ The final desktop and mobile files are 4.92 MB and 2.39 MB. The full film, task 
 ## Dataset links
 
 The header and footer link to the dataset and benchmark on Hugging Face. The published page matched the local HTML at six viewport widths. Keyboard navigation, video playback and resource links passed the browser checks. Both language guides use the same destinations. The split sizes on the page match the Hub viewer.
+
+Page metrics run separately from the player and the task explorer. The application sends coarse categories with no visitor ID or raw referrer.
+
+The desktop and mobile screenshot comparisons and counter tests passed. Browser privacy settings and network filters can reduce observed traffic.

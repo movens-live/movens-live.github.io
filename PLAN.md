@@ -128,3 +128,7 @@ Stage 3 complete. The revised layout, timing, loop, keyboard controls and galler
 3. Verify site and code documentation links against the release and publish the verified changes.
 
 All three stages are complete. The project page, code documentation and Hub cards agree on the public split sizes and resource links.
+
+## Page metrics
+
+Load a separate deferred script. Check privacy controls, repeat visits, media playback, and a blocked endpoint before release.

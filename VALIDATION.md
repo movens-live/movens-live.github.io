@@ -98,3 +98,7 @@ Checked 56 widths from 320 to 2560 px. Compared the previous layout with the rev
 Check HTTP status and repository identity for both datasets without credentials. Inspect the header and footer with and without JavaScript. Test the keyboard tab order, section navigation and mobile wrapping. Correct and rerun any failed comparisons and verify the published HTML.
 
 Chrome passed at 56 widths from 320 to 2,560 px. The five resource links are keyboard accessible. Both rows link to the correct datasets in a new tab and work without JavaScript. Minimum contrast was 12.95 to 1. Section navigation, demo playback and gallery navigation passed. The Hub viewer lists 258,045 training sessions, 512 validation sessions and 1,024 benchmark sessions.
+
+## Aggregate counter
+
+Chrome produced identical full-page screenshots at 1440 × 900 and 393 × 852 with motion reduced and video requests held constant. Local tests checked hidden tabs, repeat visits, day boundaries, storage denial, privacy preferences, blocked requests, and duplicate media events. A production-origin dry run reached the remote database without incrementing counts. Anonymous reads returned 404 and an unrelated origin returned 403.

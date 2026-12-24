@@ -55,3 +55,7 @@ Open with the laptop exchange. Show what changes when someone speaks during a mo
 ## Dataset links
 
 Connect the Dataset and Benchmark links in both resource rows to the public Movens-Duplex and Movens-Duplex-Bench repositories. Keep the benchmark navigation link local, preserve the layout, and leave the videos and paper unchanged. Check the release against the paper and show the current public split sizes alongside the benchmark.
+
+## Aggregate page metrics
+
+Keep the visible interface unchanged. Count visible page loads and deliberate interactions with the project resources.
